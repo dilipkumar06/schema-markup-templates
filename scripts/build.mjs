@@ -147,7 +147,7 @@ ${actions([['copy', 'Copy JSON'], ['copy-tag', 'Copy script tag'], ['download', 
 <details class="panel"><summary>Import or edit JSON-LD</summary>${editor('import', 'JSON-LD or a script tag', 10)}<div class="row">${fileInput('import-file', 'Or choose a file', '.json,.jsonld,.html,.htm')}<button type="button" id="apply">Load into form</button></div></details>
 <details class="panel"><summary>Save to a project</summary><div class="row">${field('Project', '<select id="project"></select>')}${field('New project name', '<input id="project-name" maxlength="80">')}${field('Schema name', '<input id="item-name" maxlength="120">')}${field('Page URL', '<input id="item-page" type="url" maxlength="500">')}<button type="button" id="save">Save</button></div></details>
 </section></div>
-${brand.contextual('#findings', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
+${brand.contextual('#findings', 'Need help implementing structured data?', 'Get professional assistance with schema markup implementation and validation')}`,
 });
 
 page('pages/validator.html', {
@@ -158,7 +158,7 @@ page('pages/validator.html', {
 <form id="input">${editor('source', 'JSON-LD or a script tag')}
 <div class="row">${fileInput('file', 'Or choose a file', '.json,.jsonld,.html,.htm')}<label class="inline"><input type="checkbox" id="google" checked> Include Google rules</label><button type="submit">Validate</button><button type="button" id="to-report">Make report</button></div></form>
 <div id="result" tabindex="-1" aria-live="polite"></div>
-${brand.contextual('#result', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
+${brand.contextual('#result', 'Need help implementing structured data?', 'Get professional assistance with schema markup implementation and validation')}`,
 });
 
 page('pages/extractor.html', {
@@ -168,7 +168,7 @@ page('pages/extractor.html', {
 <p>Open the page, view its source, and paste it here. Scripts in the pasted HTML are never run. Fetching by address is not offered because it needs a server.</p>
 <form id="input">${editor('source', 'HTML source', 12)}<div class="row">${fileInput('file', 'Or choose an HTML file', '.html,.htm,.txt')}<button type="submit">Extract</button></div></form>
 <div id="result" tabindex="-1" aria-live="polite"></div>
-${brand.contextual('#result', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
+${brand.contextual('#result', 'Need help implementing structured data?', 'Get professional assistance with schema markup implementation and validation')}`,
 });
 
 page('pages/graph.html', {
@@ -194,7 +194,7 @@ page('pages/bulk.html', {
 <div id="mapping"></div>
 <div id="result" aria-live="polite"></div>
 <div class="row" id="exports" hidden><button type="button" id="combined">Combined JSON</button><button type="button" id="zip">ZIP of files</button><button type="button" id="errors">Error report CSV</button></div>
-${brand.contextual('#result', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
+${brand.contextual('#result', 'Need help implementing structured data?', 'Get professional assistance with schema markup implementation and validation')}`,
 });
 
 page('pages/compare.html', {
@@ -204,7 +204,7 @@ page('pages/compare.html', {
 <form id="input"><div class="split">${editor('before', 'Before', 14)}${editor('after', 'After', 14)}</div><button type="submit">Compare</button></form>
 <div id="result" tabindex="-1" aria-live="polite"></div>
 <div class="row" id="exports" hidden><button type="button" id="copy">Copy report</button><button type="button" id="export">Download CSV</button></div>
-${brand.contextual('#result', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
+${brand.contextual('#result', 'Need help implementing structured data?', 'Get professional assistance with schema markup implementation and validation')}`,
 });
 
 page('pages/templates.html', {
@@ -247,7 +247,7 @@ page('pages/reports.html', {
 <label class="inline"><input type="checkbox" id="credit" name="credit" checked> Add toolkit attribution and a help link</label>
 <div class="row">${[['pdf', 'PDF'], ['csv', 'CSV'], ['json', 'JSON'], ['md', 'Markdown'], ['html', 'HTML'], ['print', 'Print']].map(([f, l]) => `<button type="button" data-format="${f}">${l}</button>`).join('')}</div></form>
 <h2>Preview</h2><div id="preview" class="report"></div>
-${brand.contextual('#preview', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
+${brand.contextual('#preview', 'Need help implementing structured data?', 'Get professional assistance with schema markup implementation and validation')}`,
 });
 
 page('pages/platforms.html', {
