@@ -2,7 +2,7 @@
 
 Free, open-source tools for writing and checking structured data. No account, no server: it runs in your browser.
 
-Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/).
+Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/).
 
 Live site: https://dilipkumar06.github.io/schema-markup-templates/
 
@@ -96,7 +96,7 @@ Every push to `main` deploys the site with GitHub Actions. In a fork, first open
 
 **Free:** stuck using this project? [Open an issue](https://github.com/dilipkumar06/schema-markup-templates/issues) and describe what happened. I'll help you there.
 
-**Done for you:** Need structured data set up or errors fixed? I can add and validate schema on your site. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/) with your website address, and I'll suggest a package and quote.
+**Done for you:** Need structured data set up or errors fixed? I can add and validate schema on your site. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/) with your website address, and I'll suggest a package and quote.
 
 ## Licence
 

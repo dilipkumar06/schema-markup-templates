@@ -68,7 +68,7 @@ ${body}
 <aside class="help" aria-labelledby="help-h">
 <h2 id="help-h">Need help?</h2>
 <p><strong>Free:</strong> stuck using this toolkit? <a href="${REPO}/issues">Open an issue</a> and describe what happened. I'll help you there.</p>
-<p><strong>Done for you:</strong> Need structured data set up or errors fixed? I can add and validate schema on your site. I've worked in SEO since 2020. <a href="https://www.linkedin.com/in/dilipkumar01/" rel="noopener">Message me on LinkedIn</a> with your website address, and I'll suggest a package and quote.</p>
+<p><strong>Done for you:</strong> Need structured data set up or errors fixed? I can add and validate schema on your site. I've worked in SEO since 2020. <a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener">Message me on LinkedIn</a> with your website address, and I'll suggest a package and quote.</p>
 </aside>
 <footer>
 <nav aria-label="Footer"><ul>${links(FOOT)}<li><a href="${REPO}">Source on GitHub</a></li></ul></nav>
