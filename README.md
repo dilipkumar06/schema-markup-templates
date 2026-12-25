@@ -8,6 +8,8 @@ Live site: https://dilipkumar06.github.io/schema-markup-templates/
 
 ![Generator](docs/screenshots/generator.png)
 
+[Documentation](https://dilipkumar06.github.io/schema-markup-templates/pages/docs.html) · [Contributing](CONTRIBUTING.md)
+
 ## What it does
 
 - **Generator**: forms built from 143 templates, with required and recommended hints. Empty fields are never output.
@@ -92,12 +94,19 @@ Every push to `main` deploys the site with GitHub Actions. In a fork, first open
 - [Google Search Central: structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)
 - [JSON-LD 1.1](https://www.w3.org/TR/json-ld11/)
 
-## Need help?
-
-**Free:** stuck using this project? [Open an issue](https://github.com/dilipkumar06/schema-markup-templates/issues) and describe what happened. I'll help you there.
-
-**Done for you:** Need structured data set up or errors fixed? I can add and validate schema on your site. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/) with your website address, and I'll suggest a package and quote.
-
 ## Licence
 
 MIT, except the Schema.org vocabulary data, which is CC BY-SA. See [NOTICE.md](NOTICE.md).
+
+## Author and services
+
+**Dilip Kumar**, SEO & Website Optimization Specialist, 6+ years in SEO. [LinkedIn](https://www.linkedin.com/in/dilipkumar06/) · [GitHub](https://github.com/dilipkumar06/)
+
+Need help implementing structured data correctly? I take on schema markup work. Services include technical and on-page SEO, WordPress, WooCommerce and e-commerce SEO, Core Web Vitals and speed optimization, structured data, SEO audits, crawling and indexing, website migration, local SEO, consulting and ongoing maintenance.
+
+[Discuss your project on LinkedIn](https://www.linkedin.com/in/dilipkumar06/) or read about the [services](https://dilipkumar06.github.io/schema-markup-templates/pages/services.html). Stuck using this toolkit? [Open an issue](https://github.com/dilipkumar06/schema-markup-templates/issues); that is free.
+
+## Related open-source projects
+
+- [Core Web Vitals Toolkit](https://github.com/dilipkumar06/core-web-vitals-checklist) ([live app](https://dilipkumar06.github.io/core-web-vitals-checklist/))
+- [WordPress SEO Checklist](https://github.com/dilipkumar06/wordpress-seo-checklist)

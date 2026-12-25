@@ -1,3 +1,4 @@
+import './lib/cta.js';
 import * as store from './lib/store.js';
 import { createVocab } from './lib/vocab.js';
 import { highlight } from './lib/highlight.js';

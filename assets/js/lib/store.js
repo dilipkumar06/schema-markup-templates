@@ -17,7 +17,7 @@ export function sanitize(input) {
   if (data.version > VERSION) throw new Error('This file was made by a newer version of the toolkit.');
   return {
     version: VERSION,
-    brand: text(data.brand, 80),
+    brand: text(data.brand, 80), credit: data.credit !== false,
     projects: data.projects.filter(isObject).slice(0, 200).map((p) => ({
       id: text(p.id, 20) || newId(), name: text(p.name, 80) || 'Website', site: text(p.site, 500),
       items: (Array.isArray(p.items) ? p.items : []).filter(isObject).slice(0, 500).map((i) => ({

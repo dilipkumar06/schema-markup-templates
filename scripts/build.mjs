@@ -10,6 +10,7 @@ import { validate, typesOf } from '../assets/js/lib/validate.js';
 import { RULES, STATUS, RULES_VERSION } from '../assets/js/lib/rules.js';
 import { PRESETS } from '../assets/js/lib/bulk.js';
 import { esc } from '../assets/js/lib/report.js';
+import * as brand from './content/branding.mjs';
 import { scriptTag } from '../assets/js/lib/model.js';
 
 // Change SITE_URL when you use a custom domain.
@@ -23,7 +24,7 @@ rmSync(join(ROOT, 'pages'), { recursive: true, force: true });
 
 const NAV = [['pages/generator.html', 'Generator'], ['pages/validator.html', 'Validator'], ['pages/extractor.html', 'Extractor'], ['pages/graph.html', 'Graph'],
   ['pages/bulk.html', 'Bulk'], ['pages/compare.html', 'Compare'], ['pages/templates.html', 'Templates'], ['pages/projects.html', 'Projects'], ['pages/reports.html', 'Reports'], ['pages/docs.html', 'Docs']];
-const FOOT = [['pages/platforms.html', 'Platform guides'], ['pages/faq.html', 'FAQ'], ['pages/changelog.html', 'Changelog'], ['pages/about.html', 'About'], ['pages/contribute.html', 'Contribute'], ['pages/privacy.html', 'Privacy']];
+const FOOT = [['pages/platforms.html', 'Platform guides'], ['pages/faq.html', 'FAQ'], ['pages/changelog.html', 'Changelog'], ['pages/about.html', 'About'], ['pages/contribute.html', 'Contribute']];
 
 function page(path, { title, description, body, script = 'common.js', jsonld, noindex }) {
   const notFound = path === '404.html';
@@ -58,20 +59,16 @@ ${jsonld ? `${scriptTag(jsonld, true)}\n` : ''}</head>
 <a class="logo" href="${up || './'}"><img src="${up}assets/icons/favicon.svg" alt="" width="20" height="20"> Schema Markup Toolkit</a>
 <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 <button id="theme" type="button">Theme</button>
-<nav id="nav" aria-label="Main"><ul>${links(NAV)}</ul></nav>
+<nav id="nav" aria-label="Main"><ul>${links(NAV)}${brand.headerItem(up, path)}</ul></nav>
 </header>
 <main id="main">
 <div id="status" role="status" aria-live="polite"></div>
 <noscript><p class="notice">The interactive tools need JavaScript. The template documentation is readable without it.</p></noscript>
 ${body}
 </main>
-<aside class="help" aria-labelledby="help-h">
-<h2 id="help-h">Need help?</h2>
-<p><strong>Free:</strong> stuck using this toolkit? <a href="${REPO}/issues">Open an issue</a> and describe what happened. I'll help you there.</p>
-<p><strong>Done for you:</strong> Need structured data set up or errors fixed? I can add and validate schema on your site. I've worked in SEO since 2020. <a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener">Message me on LinkedIn</a> with your website address, and I'll suggest a package and quote.</p>
-</aside>
 <footer>
-<nav aria-label="Footer"><ul>${links(FOOT)}<li><a href="${REPO}">Source on GitHub</a></li></ul></nav>
+${brand.footer({ up, app: 'Schema Markup Toolkit', about: 'Free JSON-LD generator, validator and templates.', repo: REPO, docs: 'pages/docs.html' })}
+<nav aria-label="Footer"><ul>${links(FOOT)}</ul></nav>
 <p>Free and open source under the MIT licence. Not affiliated with Google or Schema.org.</p>
 </footer>
 </body>
@@ -121,13 +118,15 @@ for (const t of list) out(`examples/${t.category}/${t.slug}.json`, `${JSON.strin
 page('index.html', {
   title: 'Schema Markup Toolkit: free JSON-LD generator and validator',
   description: 'Free, open-source structured data toolkit: generate, validate, extract, compare and export JSON-LD with Schema.org and Google checks.',
-  jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Schema Markup Toolkit', url: SITE_URL, applicationCategory: 'DeveloperApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
+  jsonld: { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Schema Markup Toolkit', url: SITE_URL, applicationCategory: 'DeveloperApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: brand.person },
   body: `<h1>Write and check structured data</h1>
 <p class="lead">Generate JSON-LD from ${docs.length} templates, validate what you already have and keep it organised by website. No account; your data stays in this browser.</p>
 <p class="row"><a class="button" href="pages/generator.html">Open the generator</a> <a href="pages/validator.html">Validate existing markup</a></p>
 <h2>Tools</h2>
 <dl class="tools">${[['generator', 'Generator', 'Fill a form, get JSON-LD. Empty fields are left out.'], ['validator', 'Validator', 'Syntax, structure, vocabulary, value types and Google rules, reported separately.'], ['extractor', 'Extractor', 'Read JSON-LD, Microdata and RDFa from page source.'], ['graph', 'Graph builder', 'Connect entities with @id into one @graph.'], ['bulk', 'Bulk generator', 'Turn a CSV or JSON list into markup.'], ['compare', 'Comparison', 'See what changed between two versions.'], ['projects', 'Saved projects', 'Keep schemas by website and page.'], ['reports', 'Reports', 'PDF, CSV, JSON, Markdown, HTML or print.']].map(([h, t, d]) => `<dt><a href="pages/${h}.html">${t}</a></dt><dd>${d}</dd>`).join('')}</dl>
-<p>Valid markup does not guarantee a rich result. Only describe what is true and visible on the page.</p>`,
+<p>Valid markup does not guarantee a rich result. Only describe what is true and visible on the page.</p>
+${brand.assistance(REPO, 'Missing or broken structured data is a good place to start.')}
+${brand.explore('schema')}`,
 });
 
 page('pages/generator.html', {
@@ -147,7 +146,8 @@ ${actions([['copy', 'Copy JSON'], ['copy-tag', 'Copy script tag'], ['download', 
 <div id="preview"></div>
 <details class="panel"><summary>Import or edit JSON-LD</summary>${editor('import', 'JSON-LD or a script tag', 10)}<div class="row">${fileInput('import-file', 'Or choose a file', '.json,.jsonld,.html,.htm')}<button type="button" id="apply">Load into form</button></div></details>
 <details class="panel"><summary>Save to a project</summary><div class="row">${field('Project', '<select id="project"></select>')}${field('New project name', '<input id="project-name" maxlength="80">')}${field('Schema name', '<input id="item-name" maxlength="120">')}${field('Page URL', '<input id="item-page" type="url" maxlength="500">')}<button type="button" id="save">Save</button></div></details>
-</section></div>`,
+</section></div>
+${brand.contextual('#findings', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
 });
 
 page('pages/validator.html', {
@@ -157,7 +157,8 @@ page('pages/validator.html', {
 <p>Checks run in your browser. They are not Google's Rich Results Test.</p>
 <form id="input">${editor('source', 'JSON-LD or a script tag')}
 <div class="row">${fileInput('file', 'Or choose a file', '.json,.jsonld,.html,.htm')}<label class="inline"><input type="checkbox" id="google" checked> Include Google rules</label><button type="submit">Validate</button><button type="button" id="to-report">Make report</button></div></form>
-<div id="result" tabindex="-1" aria-live="polite"></div>`,
+<div id="result" tabindex="-1" aria-live="polite"></div>
+${brand.contextual('#result', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
 });
 
 page('pages/extractor.html', {
@@ -166,7 +167,8 @@ page('pages/extractor.html', {
   body: `<h1>Extractor</h1>
 <p>Open the page, view its source, and paste it here. Scripts in the pasted HTML are never run. Fetching by address is not offered because it needs a server.</p>
 <form id="input">${editor('source', 'HTML source', 12)}<div class="row">${fileInput('file', 'Or choose an HTML file', '.html,.htm,.txt')}<button type="submit">Extract</button></div></form>
-<div id="result" tabindex="-1" aria-live="polite"></div>`,
+<div id="result" tabindex="-1" aria-live="polite"></div>
+${brand.contextual('#result', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
 });
 
 page('pages/graph.html', {
@@ -191,7 +193,8 @@ page('pages/bulk.html', {
 <form id="input">${editor('source', 'CSV or a JSON list', 8)}<div class="row">${fileInput('file', 'Or choose a file', '.csv,.json,.txt')}<button type="submit">Read columns</button></div></form>
 <div id="mapping"></div>
 <div id="result" aria-live="polite"></div>
-<div class="row" id="exports" hidden><button type="button" id="combined">Combined JSON</button><button type="button" id="zip">ZIP of files</button><button type="button" id="errors">Error report CSV</button></div>`,
+<div class="row" id="exports" hidden><button type="button" id="combined">Combined JSON</button><button type="button" id="zip">ZIP of files</button><button type="button" id="errors">Error report CSV</button></div>
+${brand.contextual('#result', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
 });
 
 page('pages/compare.html', {
@@ -200,7 +203,8 @@ page('pages/compare.html', {
   body: `<h1>Compare</h1>
 <form id="input"><div class="split">${editor('before', 'Before', 14)}${editor('after', 'After', 14)}</div><button type="submit">Compare</button></form>
 <div id="result" tabindex="-1" aria-live="polite"></div>
-<div class="row" id="exports" hidden><button type="button" id="copy">Copy report</button><button type="button" id="export">Download CSV</button></div>`,
+<div class="row" id="exports" hidden><button type="button" id="copy">Copy report</button><button type="button" id="export">Download CSV</button></div>
+${brand.contextual('#result', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
 });
 
 page('pages/templates.html', {
@@ -240,8 +244,10 @@ page('pages/reports.html', {
   body: `<h1>Reports</h1>
 <form id="report">${editor('source', 'JSON-LD', 10)}
 <div class="row">${field('Website or page URL', '<input id="url" type="url">')}${field('Prepared by (optional)', '<input id="brand" maxlength="80">')}</div>
+<label class="inline"><input type="checkbox" id="credit" name="credit" checked> Add toolkit attribution and a help link</label>
 <div class="row">${[['pdf', 'PDF'], ['csv', 'CSV'], ['json', 'JSON'], ['md', 'Markdown'], ['html', 'HTML'], ['print', 'Print']].map(([f, l]) => `<button type="button" data-format="${f}">${l}</button>`).join('')}</div></form>
-<h2>Preview</h2><div id="preview" class="report"></div>`,
+<h2>Preview</h2><div id="preview" class="report"></div>
+${brand.contextual('#preview', 'Need help implementing structured data correctly?', 'Get professional schema markup assistance')}`,
 });
 
 page('pages/platforms.html', {
@@ -281,7 +287,9 @@ page('pages/changelog.html', { title: 'Changelog: Schema Markup Toolkit', descri
 page('pages/about.html', {
   title: 'About the Schema Markup Toolkit', description: 'Who the toolkit is for and what it does not do.',
   body: `<h1>About</h1><p>A free toolkit for SEO professionals, developers, agencies, shops and site owners who write structured data. It began as five copy-and-paste templates and is maintained by <a href="https://github.com/dilipkumar06">Dilip Kumar</a>.</p>
-<h2>What it does not do</h2><ul><li>It does not promise rich results or rankings.</li><li>It does not invent ratings, prices or business details.</li><li>It does not collect anything about you.</li></ul>`,
+<h2>What it does not do</h2><ul><li>It does not promise rich results or rankings.</li><li>It does not invent ratings, prices or business details.</li><li>It does not collect anything about you.</li></ul>
+${brand.authorSection()}`,
+  jsonld: { '@context': 'https://schema.org', ...brand.person },
 });
 page('pages/contribute.html', {
   title: 'Contribute to the Schema Markup Toolkit', description: 'Report a problem, suggest a template or send a pull request.',
@@ -289,7 +297,15 @@ page('pages/contribute.html', {
 });
 page('pages/privacy.html', {
   title: 'Privacy: Schema Markup Toolkit', description: 'What the toolkit stores and what it sends.',
-  body: `<h1>Privacy</h1><ul><li>No accounts, cookies, analytics or advertising.</li><li>Markup, HTML and projects you enter are processed in your browser and are not sent anywhere.</li><li>Projects are kept in local storage.</li><li>The site is hosted on GitHub Pages, which logs requests under GitHub's privacy statement.</li></ul><p>Clear this site's data in your browser to delete everything.</p>`,
+  body: `<h1>Privacy</h1><ul><li>No accounts, cookies, analytics or third-party advertising. The pages mention the author's paid services; nothing tracks whether you click.</li><li>The project enquiry page stores and sends nothing. It writes a message for you to copy.</li><li>Markup, HTML and projects you enter are processed in your browser and are not sent anywhere.</li><li>Projects are kept in local storage.</li><li>The site is hosted on GitHub Pages, which logs requests under GitHub's privacy statement.</li></ul><p>Clear this site's data in your browser to delete everything.</p>`,
+});
+page('pages/services.html', {
+  title: 'Professional SEO services by Dilip Kumar', description: 'Technical SEO, WordPress, speed, structured data, audit and migration services from the maintainer of the Schema Markup Toolkit.',
+  body: brand.servicesBody(),
+});
+page('pages/enquiry.html', {
+  title: 'Project enquiry: Schema Markup Toolkit', description: 'Prepare a project enquiry for SEO or website optimization work and send it on LinkedIn.', script: 'pages/enquiry.js',
+  body: brand.enquiryBody(),
 });
 page('404.html', { title: 'Page not found', description: 'The page you asked for does not exist.', noindex: true, body: '<h1>Page not found</h1><p><a href="./">Home</a> or <a href="pages/templates.html">template library</a>.</p>' });
 
