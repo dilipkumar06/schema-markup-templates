@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Example headline",
+  "image": "https://www.example.com/photo.jpg",
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-01-20",
+  "author": {
+    "@type": "Person",
+    "name": "Author Name",
+    "url": "https://www.example.com/about/"
+  }
+}
