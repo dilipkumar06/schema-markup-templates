@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Example news page",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".headline",
+      ".summary"
+    ]
+  },
+  "url": "https://www.example.com/news/"
+}

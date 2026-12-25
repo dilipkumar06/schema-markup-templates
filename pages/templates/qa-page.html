@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Question and answer page schema template (JSON-LD)</title>
+<meta name="description" content="Question and answer page: One question with user answers. Example JSON-LD, properties and Google support status.">
+<link rel="canonical" href="https://dilipkumar06.github.io/schema-markup-templates/pages/templates/qa-page.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Question and answer page schema template (JSON-LD)">
+<meta property="og:description" content="Question and answer page: One question with user answers. Example JSON-LD, properties and Google support status.">
+<meta property="og:url" content="https://dilipkumar06.github.io/schema-markup-templates/pages/templates/qa-page.html">
+<meta property="og:image" content="https://dilipkumar06.github.io/schema-markup-templates/assets/images/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/app.css">
+<script src="../../assets/js/theme.js"></script>
+<script type="module" src="../../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../../"><img src="../../assets/icons/favicon.svg" alt="" width="20" height="20"> Schema Markup Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<button id="theme" type="button">Theme</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../../pages/generator.html">Generator</a></li><li><a href="../../pages/validator.html">Validator</a></li><li><a href="../../pages/extractor.html">Extractor</a></li><li><a href="../../pages/graph.html">Graph</a></li><li><a href="../../pages/bulk.html">Bulk</a></li><li><a href="../../pages/compare.html">Compare</a></li><li><a href="../../pages/templates.html">Templates</a></li><li><a href="../../pages/projects.html">Projects</a></li><li><a href="../../pages/reports.html">Reports</a></li><li><a href="../../pages/docs.html">Docs</a></li></ul></nav>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The template documentation is readable without it.</p></noscript>
+<p><a href="../templates.html">Template library</a></p><h1>Question and answer page</h1><p class="lead">One question with user answers.</p>
+<dl><dt>Schema type</dt><dd>QAPage</dd><dt>Category</dt><dd>Websites and navigation</dd><dt>Use it for</dt><dd>Community Q&amp;A.</dd>
+<dt>Google status</dt><dd>Supported search feature: Q&amp;A page. Only for pages where users can submit answers.</dd><dt>Last reviewed</dt><dd>2026-12-25</dd></dl>
+<p><a class="button" href="../generator.html?t=qa-page">Open in generator</a></p>
+<h2>Example</h2><pre tabindex="0"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;QAPage&quot;,
+  &quot;mainEntity&quot;: {
+    &quot;@type&quot;: &quot;Question&quot;,
+    &quot;name&quot;: &quot;How do I reset it?&quot;,
+    &quot;text&quot;: &quot;Full question.&quot;,
+    &quot;answerCount&quot;: 1,
+    &quot;datePublished&quot;: &quot;2026-01-15T09:00:00+00:00&quot;,
+    &quot;author&quot;: {
+      &quot;@type&quot;: &quot;Person&quot;,
+      &quot;name&quot;: &quot;Jane Example&quot;,
+      &quot;url&quot;: &quot;https://www.example.com/about/jane/&quot;
+    },
+    &quot;suggestedAnswer&quot;: {
+      &quot;@type&quot;: &quot;Answer&quot;,
+      &quot;text&quot;: &quot;Hold the button for ten seconds.&quot;,
+      &quot;url&quot;: &quot;https://www.example.com/q/1#a1&quot;,
+      &quot;datePublished&quot;: &quot;2026-01-16T09:00:00+00:00&quot;,
+      &quot;author&quot;: {
+        &quot;@type&quot;: &quot;Person&quot;,
+        &quot;name&quot;: &quot;Sam Reply&quot;,
+        &quot;url&quot;: &quot;https://www.example.com/about/jane/&quot;
+      },
+      &quot;upvoteCount&quot;: 3
+    }
+  }
+}
+&lt;/script&gt;</code></pre>
+<div class="scroll" tabindex="0"><table><caption>Properties used in this template</caption><thead><tr><th scope="col">Property</th><th scope="col">On type</th><th scope="col">Expected</th><th scope="col">Google</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td><code>mainEntity</code></td><td>QAPage</td><td>Thing</td><td>Required by Google</td><td>Indicates the primary entity described in some page or other CreativeWork.</td></tr><tr><td><code>mainEntity.name</code></td><td>Question</td><td>Text</td><td>Required by Google</td><td>The name of the item.</td></tr><tr><td><code>mainEntity.text</code></td><td>Question</td><td>Text</td><td>Optional</td><td>The textual content of this CreativeWork.</td></tr><tr><td><code>mainEntity.answerCount</code></td><td>Question</td><td>Integer</td><td>Required by Google</td><td>The number of answers this question has received.</td></tr><tr><td><code>mainEntity.datePublished</code></td><td>Question</td><td>Date, DateTime</td><td>Optional</td><td>Date of first publication or broadcast.</td></tr><tr><td><code>mainEntity.author</code></td><td>Question</td><td>Organization, Person</td><td>Optional</td><td>The author of this content or rating.</td></tr><tr><td><code>mainEntity.author.name</code></td><td>Person</td><td>Text</td><td>Optional</td><td>The name of the item.</td></tr><tr><td><code>mainEntity.author.url</code></td><td>Person</td><td>URL</td><td>Optional</td><td>URL of the item.</td></tr><tr><td><code>mainEntity.suggestedAnswer</code></td><td>Question</td><td>Answer, ItemList</td><td>Required by Google</td><td>An answer (possibly one of several, possibly incorrect) to a Question, e.g.</td></tr><tr><td><code>mainEntity.suggestedAnswer.text</code></td><td>Answer</td><td>Text</td><td>Optional</td><td>The textual content of this CreativeWork.</td></tr><tr><td><code>mainEntity.suggestedAnswer.url</code></td><td>Answer</td><td>URL</td><td>Optional</td><td>URL of the item.</td></tr><tr><td><code>mainEntity.suggestedAnswer.datePublished</code></td><td>Answer</td><td>Date, DateTime</td><td>Optional</td><td>Date of first publication or broadcast.</td></tr><tr><td><code>mainEntity.suggestedAnswer.author</code></td><td>Answer</td><td>Organization, Person</td><td>Optional</td><td>The author of this content or rating.</td></tr><tr><td><code>mainEntity.suggestedAnswer.author.name</code></td><td>Person</td><td>Text</td><td>Optional</td><td>The name of the item.</td></tr><tr><td><code>mainEntity.suggestedAnswer.author.url</code></td><td>Person</td><td>URL</td><td>Optional</td><td>URL of the item.</td></tr><tr><td><code>mainEntity.suggestedAnswer.upvoteCount</code></td><td>Answer</td><td>Integer</td><td>Optional</td><td>The number of upvotes this question, answer or comment has received from the community.</td></tr></tbody></table></div>
+<h2>Nested entities</h2><ul><li><code>mainEntity: Question</code></li><li><code>mainEntity.author: Person</code></li><li><code>mainEntity.suggestedAnswer: Answer</code></li><li><code>mainEntity.suggestedAnswer.author: Person</code></li></ul>
+<h2>How to implement</h2><ol><li>Replace every example value with real information shown on the page. Delete what you cannot fill.</li><li>Add the script element to that page only, in the head or body.</li><li>Check it in the <a href="../validator.html">validator</a> and with Google's Rich Results Test where the feature is supported.</li></ol>
+<h2>References</h2><ul><li><a href="https://schema.org/QAPage" rel="noopener">Schema.org: QAPage</a></li><li><a href="https://developers.google.com/search/docs/appearance/structured-data/qapage" rel="noopener">Google Search Central</a></li></ul>
+</main>
+<footer>
+<nav aria-label="Footer"><ul><li><a href="../../pages/platforms.html">Platform guides</a></li><li><a href="../../pages/faq.html">FAQ</a></li><li><a href="../../pages/changelog.html">Changelog</a></li><li><a href="../../pages/about.html">About</a></li><li><a href="../../pages/contribute.html">Contribute</a></li><li><a href="../../pages/privacy.html">Privacy</a></li><li><a href="https://github.com/dilipkumar06/schema-markup-templates">Source on GitHub</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with Google or Schema.org.</p>
+</footer>
+</body>
+</html>

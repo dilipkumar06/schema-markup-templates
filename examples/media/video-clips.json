@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Example tutorial",
+  "thumbnailUrl": "https://www.example.com/images/photo.jpg",
+  "uploadDate": "2026-01-15T09:00:00+00:00",
+  "hasPart": [
+    {
+      "@type": "Clip",
+      "name": "Introduction",
+      "startOffset": 0,
+      "endOffset": 30,
+      "url": "https://www.example.com/video?t=0"
+    }
+  ]
+}

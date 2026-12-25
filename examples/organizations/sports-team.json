@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SportsTeam",
+  "name": "Example Rovers",
+  "sport": "Football",
+  "url": "https://www.example.com/",
+  "coach": {
+    "@type": "Person",
+    "name": "Alex Coach",
+    "url": "https://www.example.com/about/jane/"
+  }
+}

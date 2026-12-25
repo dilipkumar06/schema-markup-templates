@@ -1,0 +1,8 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Airline",
+  "name": "Example Air",
+  "url": "https://www.example.com/",
+  "iataCode": "XX",
+  "logo": "https://www.example.com/logo.png"
+}

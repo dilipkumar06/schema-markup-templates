@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jane Example",
+  "url": "https://www.example.com/authors/jane/",
+  "knowsAbout": [
+    "SEO",
+    "WordPress"
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Example University"
+  }
+}

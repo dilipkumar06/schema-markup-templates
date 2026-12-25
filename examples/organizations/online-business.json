@@ -1,0 +1,8 @@
+{
+  "@context": "https://schema.org",
+  "@type": "OnlineBusiness",
+  "name": "Example Online",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/logo.png",
+  "email": "hello@example.com"
+}

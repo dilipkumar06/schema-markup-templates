@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "Example Book",
+  "author": {
+    "@type": "Person",
+    "name": "Jane Example",
+    "url": "https://www.example.com/about/jane/"
+  },
+  "url": "https://www.example.com/book/",
+  "workExample": {
+    "@type": "Book",
+    "isbn": "9783161484100",
+    "bookFormat": "https://schema.org/Paperback",
+    "inLanguage": "en"
+  }
+}

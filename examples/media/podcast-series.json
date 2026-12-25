@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastSeries",
+  "name": "Example podcast",
+  "url": "https://www.example.com/podcast/",
+  "webFeed": "https://www.example.com/feed.xml",
+  "author": {
+    "@type": "Person",
+    "name": "Jane Example",
+    "url": "https://www.example.com/about/jane/"
+  }
+}

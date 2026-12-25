@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MusicAlbum",
+  "name": "Example album",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "Example Band"
+  },
+  "numTracks": 10
+}

@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Guides",
+  "url": "https://www.example.com/guides/",
+  "hasPart": [
+    {
+      "@type": "Article",
+      "headline": "First guide",
+      "url": "https://www.example.com/guides/one/"
+    }
+  ]
+}

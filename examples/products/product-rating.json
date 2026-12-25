@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Example Product",
+  "image": "https://www.example.com/images/photo.jpg",
+  "description": "Short description of the product.",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 4.4,
+    "reviewCount": 89
+  },
+  "review": {
+    "@type": "Review",
+    "author": {
+      "@type": "Person",
+      "name": "Jane Example",
+      "url": "https://www.example.com/about/jane/"
+    },
+    "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": 4,
+      "bestRating": 5,
+      "worstRating": 1
+    },
+    "reviewBody": "The text of a real review."
+  }
+}

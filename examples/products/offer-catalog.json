@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  "name": "Example price list",
+  "itemListElement": [
+    {
+      "@type": "Offer",
+      "name": "Basic",
+      "price": "10.00",
+      "priceCurrency": "USD"
+    },
+    {
+      "@type": "Offer",
+      "name": "Plus",
+      "price": "20.00",
+      "priceCurrency": "USD"
+    }
+  ]
+}

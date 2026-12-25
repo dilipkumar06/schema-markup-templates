@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DiscussionForumPosting",
+  "headline": "Example question",
+  "text": "The text of the post.",
+  "url": "https://www.example.com/thread/1",
+  "datePublished": "2026-01-15T09:00:00+00:00",
+  "author": {
+    "@type": "Person",
+    "name": "Jane Example",
+    "url": "https://www.example.com/about/jane/"
+  },
+  "comment": {
+    "@type": "Comment",
+    "text": "A reply.",
+    "datePublished": "2026-01-16T09:00:00+00:00",
+    "author": {
+      "@type": "Person",
+      "name": "Sam Reply",
+      "url": "https://www.example.com/about/jane/"
+    }
+  }
+}

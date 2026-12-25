@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "TVSeries",
+  "name": "Example tv series",
+  "numberOfSeasons": 2,
+  "director": {
+    "@type": "Person",
+    "name": "Alex Director",
+    "url": "https://www.example.com/about/jane/"
+  }
+}

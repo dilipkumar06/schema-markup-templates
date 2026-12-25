@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Example Shop",
+  "hasMemberProgram": {
+    "@type": "MemberProgram",
+    "name": "Example Club",
+    "description": "Points on every order.",
+    "hasTiers": {
+      "@type": "MemberProgramTier",
+      "name": "Silver",
+      "hasTierBenefit": "https://schema.org/TierBenefitLoyaltyPoints",
+      "membershipPointsEarned": 1
+    }
+  }
+}

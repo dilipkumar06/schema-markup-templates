@@ -1,0 +1,18 @@
+# Copy to .github/workflows/ in your own repository and set the paths.
+name: Validate structured data
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: dilipkumar06/schema-markup-templates
+          path: .schema-toolkit
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node .schema-toolkit/bin/schema-validate.mjs schema/*.json

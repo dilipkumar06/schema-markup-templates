@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProductGroup",
+  "name": "Example Shirt",
+  "description": "A shirt sold in two colours.",
+  "url": "https://www.example.com/shirt/",
+  "productGroupID": "SHIRT-1",
+  "variesBy": [
+    "https://schema.org/color"
+  ],
+  "brand": {
+    "@type": "Brand",
+    "name": "Example Brand"
+  },
+  "hasVariant": [
+    {
+      "@type": "Product",
+      "name": "Example Shirt, blue",
+      "sku": "SHIRT-1-BL",
+      "color": "Blue",
+      "image": "https://www.example.com/images/photo.jpg",
+      "offers": {
+        "@type": "Offer",
+        "price": "19.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.example.com/buy/"
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "Example Shirt, green",
+      "sku": "SHIRT-1-GR",
+      "color": "Green",
+      "image": "https://www.example.com/images/photo.jpg",
+      "offers": {
+        "@type": "Offer",
+        "price": "19.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.example.com/buy/"
+      }
+    }
+  ]
+}

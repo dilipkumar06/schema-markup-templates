@@ -1,0 +1,645 @@
+{
+  "version": "2026-12-25",
+  "statuses": {
+    "supported": "Supported search feature",
+    "restricted": "Restricted search feature",
+    "retired": "Retired or no longer documented",
+    "vocabulary": "Schema.org only"
+  },
+  "rules": [
+    {
+      "id": "article",
+      "name": "Article",
+      "types": [
+        "Article",
+        "NewsArticle",
+        "BlogPosting"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/article",
+      "required": [],
+      "recommended": [
+        "author",
+        "author.name",
+        "author.url",
+        "datePublished",
+        "dateModified",
+        "headline",
+        "image"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "breadcrumb",
+      "name": "Breadcrumb",
+      "types": [
+        "BreadcrumbList"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb",
+      "required": [
+        "itemListElement",
+        "itemListElement.position",
+        "itemListElement.name|itemListElement.item.name"
+      ],
+      "recommended": [],
+      "note": "Needs at least two items. The last item may omit \"item\".",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "carousel",
+      "name": "Carousel list",
+      "types": [
+        "ItemList"
+      ],
+      "status": "restricted",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/carousel",
+      "required": [
+        "itemListElement",
+        "itemListElement.position",
+        "itemListElement.url|itemListElement.item.url"
+      ],
+      "recommended": [],
+      "note": "Only with a supported item type.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "course",
+      "name": "Course list",
+      "types": [
+        "Course"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/course",
+      "required": [
+        "name",
+        "description"
+      ],
+      "recommended": [
+        "provider"
+      ],
+      "note": "List at least three courses.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "dataset",
+      "name": "Dataset",
+      "types": [
+        "Dataset"
+      ],
+      "status": "restricted",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/dataset",
+      "required": [
+        "name",
+        "description"
+      ],
+      "recommended": [
+        "creator",
+        "license",
+        "distribution"
+      ],
+      "note": "Used by Dataset Search.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "forum",
+      "name": "Discussion forum",
+      "types": [
+        "DiscussionForumPosting",
+        "SocialMediaPosting"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/discussion-forum",
+      "required": [
+        "author",
+        "author.name",
+        "datePublished",
+        "text|image|video"
+      ],
+      "recommended": [
+        "author.url",
+        "comment",
+        "url",
+        "interactionStatistic"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "quiz",
+      "name": "Education Q&A",
+      "types": [
+        "Quiz"
+      ],
+      "status": "restricted",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/education-qa",
+      "required": [
+        "hasPart"
+      ],
+      "recommended": [
+        "about",
+        "educationalAlignment"
+      ],
+      "note": "Availability is limited; check the documentation.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "employer-rating",
+      "name": "Employer rating",
+      "types": [
+        "EmployerAggregateRating"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/employer-rating",
+      "required": [
+        "itemReviewed",
+        "ratingValue",
+        "ratingCount|reviewCount"
+      ],
+      "recommended": [
+        "bestRating",
+        "worstRating"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "event",
+      "name": "Event",
+      "types": [
+        "Event"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/event",
+      "required": [
+        "name",
+        "startDate",
+        "location",
+        "location.address"
+      ],
+      "recommended": [
+        "description",
+        "endDate",
+        "eventStatus",
+        "image",
+        "offers",
+        "organizer"
+      ],
+      "note": "Online-only events do not qualify.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "factcheck",
+      "name": "Fact check",
+      "types": [
+        "ClaimReview"
+      ],
+      "status": "retired",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/factcheck",
+      "required": [
+        "claimReviewed",
+        "reviewRating",
+        "url"
+      ],
+      "recommended": [
+        "author"
+      ],
+      "note": "Google says it is phasing out this markup in Search.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "image",
+      "name": "Image licence",
+      "types": [
+        "ImageObject"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/image-license-metadata",
+      "required": [
+        "contentUrl",
+        "creator|creditText|copyrightNotice|license"
+      ],
+      "recommended": [
+        "acquireLicensePage"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "job",
+      "name": "Job posting",
+      "types": [
+        "JobPosting"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/job-posting",
+      "required": [
+        "title",
+        "description",
+        "datePosted",
+        "hiringOrganization",
+        "jobLocation|jobLocationType"
+      ],
+      "recommended": [
+        "baseSalary",
+        "employmentType",
+        "identifier",
+        "validThrough",
+        "directApply"
+      ],
+      "note": "Availability varies by country. Remove closed jobs.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "local",
+      "name": "Local business",
+      "types": [
+        "LocalBusiness"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+      "required": [
+        "name",
+        "address"
+      ],
+      "recommended": [
+        "telephone",
+        "url",
+        "geo",
+        "openingHoursSpecification",
+        "priceRange"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "math",
+      "name": "Math solver",
+      "types": [
+        "MathSolver"
+      ],
+      "status": "restricted",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/math-solvers",
+      "required": [
+        "potentialAction",
+        "url",
+        "usageInfo",
+        "learningResourceType"
+      ],
+      "recommended": [
+        "inLanguage",
+        "assesses"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "movie",
+      "name": "Movie carousel",
+      "types": [
+        "Movie"
+      ],
+      "status": "restricted",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/movie",
+      "required": [
+        "name",
+        "image"
+      ],
+      "recommended": [
+        "dateCreated",
+        "director"
+      ],
+      "note": "Carousel is mobile only.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "organization",
+      "name": "Organization details",
+      "types": [
+        "Organization"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/organization",
+      "required": [],
+      "recommended": [
+        "name",
+        "url",
+        "logo",
+        "sameAs",
+        "address",
+        "telephone",
+        "description"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "profile",
+      "name": "Profile page",
+      "types": [
+        "ProfilePage"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/profile-page",
+      "required": [
+        "mainEntity",
+        "mainEntity.name"
+      ],
+      "recommended": [
+        "dateCreated",
+        "dateModified"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "product",
+      "name": "Product snippet",
+      "types": [
+        "Product"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet",
+      "required": [
+        "name",
+        "offers|review|aggregateRating"
+      ],
+      "recommended": [
+        "image"
+      ],
+      "note": "Merchant listings need more; see the merchant listing page.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "variants",
+      "name": "Product variants",
+      "types": [
+        "ProductGroup"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+      "required": [
+        "name"
+      ],
+      "recommended": [
+        "productGroupID",
+        "variesBy",
+        "hasVariant"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "qa",
+      "name": "Q&A page",
+      "types": [
+        "QAPage"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/qapage",
+      "required": [
+        "mainEntity",
+        "mainEntity.name",
+        "mainEntity.answerCount",
+        "mainEntity.acceptedAnswer|mainEntity.suggestedAnswer"
+      ],
+      "recommended": [],
+      "note": "Only for pages where users can submit answers.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "recipe",
+      "name": "Recipe",
+      "types": [
+        "Recipe"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/recipe",
+      "required": [
+        "name",
+        "image"
+      ],
+      "recommended": [
+        "author",
+        "datePublished",
+        "description",
+        "prepTime",
+        "cookTime",
+        "totalTime",
+        "recipeIngredient",
+        "recipeInstructions",
+        "recipeYield"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "review",
+      "name": "Review snippet",
+      "types": [
+        "Review"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet",
+      "required": [
+        "author",
+        "itemReviewed",
+        "reviewRating.ratingValue"
+      ],
+      "recommended": [
+        "datePublished"
+      ],
+      "note": "Self-serving reviews of your own business are not eligible.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "rating",
+      "name": "Aggregate rating snippet",
+      "types": [
+        "AggregateRating"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet",
+      "required": [
+        "itemReviewed",
+        "ratingValue",
+        "ratingCount|reviewCount"
+      ],
+      "recommended": [
+        "bestRating",
+        "worstRating"
+      ],
+      "note": "Ratings must be real and visible on the page.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "software",
+      "name": "Software app",
+      "types": [
+        "SoftwareApplication"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/software-app",
+      "required": [
+        "name",
+        "offers.price",
+        "aggregateRating|review"
+      ],
+      "recommended": [
+        "applicationCategory",
+        "operatingSystem"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "speakable",
+      "name": "Speakable",
+      "types": [
+        "SpeakableSpecification"
+      ],
+      "status": "restricted",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/speakable",
+      "required": [
+        "cssSelector|xpath"
+      ],
+      "recommended": [],
+      "note": "Beta, for news in limited places.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "vacation",
+      "name": "Vacation rental",
+      "types": [
+        "VacationRental"
+      ],
+      "status": "restricted",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/vacation-rental",
+      "required": [
+        "name",
+        "identifier",
+        "image",
+        "latitude",
+        "longitude",
+        "containsPlace"
+      ],
+      "recommended": [
+        "address"
+      ],
+      "note": "Needs Google partner access.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "video",
+      "name": "Video",
+      "types": [
+        "VideoObject"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/video",
+      "required": [
+        "name",
+        "thumbnailUrl",
+        "uploadDate"
+      ],
+      "recommended": [
+        "description",
+        "duration",
+        "contentUrl|embedUrl"
+      ],
+      "note": "",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "sitename",
+      "name": "Site name",
+      "types": [
+        "WebSite"
+      ],
+      "status": "supported",
+      "url": "https://developers.google.com/search/docs/appearance/site-names",
+      "required": [
+        "name",
+        "url"
+      ],
+      "recommended": [
+        "alternateName"
+      ],
+      "note": "Use on the home page only.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "book",
+      "name": "Book actions",
+      "types": [
+        "Book"
+      ],
+      "status": "restricted",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/book",
+      "required": [
+        "name",
+        "author",
+        "url",
+        "workExample"
+      ],
+      "recommended": [
+        "sameAs"
+      ],
+      "note": "Limited to approved providers.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "faq",
+      "name": "FAQ rich result",
+      "types": [
+        "FAQPage"
+      ],
+      "status": "retired",
+      "url": "https://developers.google.com/search/updates",
+      "required": [],
+      "recommended": [],
+      "note": "Google no longer documents FAQ rich results for general sites. The markup is still valid Schema.org.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "howto",
+      "name": "How-to rich result",
+      "types": [
+        "HowTo"
+      ],
+      "status": "retired",
+      "url": "https://developers.google.com/search/updates",
+      "required": [],
+      "recommended": [],
+      "note": "Google removed How-to rich results.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "claim-course",
+      "name": "Course info",
+      "types": [
+        "CourseInstance"
+      ],
+      "status": "retired",
+      "url": "https://developers.google.com/search/updates",
+      "required": [],
+      "recommended": [],
+      "note": "The course info feature is no longer documented.",
+      "verified": "2026-12-25"
+    },
+    {
+      "id": "occupation",
+      "name": "Estimated salary",
+      "types": [
+        "Occupation"
+      ],
+      "status": "retired",
+      "url": "https://developers.google.com/search/updates",
+      "required": [],
+      "recommended": [],
+      "note": "The estimated salary feature is no longer documented.",
+      "verified": "2026-12-25"
+    }
+  ]
+}

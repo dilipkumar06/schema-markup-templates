@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "title": "Example Job Title",
+  "description": "<p>Duties, requirements and benefits.</p>",
+  "datePosted": "2026-12-01",
+  "validThrough": "2027-01-31T23:59",
+  "employmentType": "FULL_TIME",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Example Company",
+    "sameAs": "https://www.example.com/"
+  },
+  "jobLocation": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1 Example Street",
+      "addressLocality": "Springfield",
+      "addressRegion": "IL",
+      "postalCode": "62701",
+      "addressCountry": "US"
+    }
+  },
+  "baseSalary": {
+    "@type": "MonetaryAmount",
+    "currency": "USD",
+    "value": {
+      "@type": "QuantitativeValue",
+      "value": 50000,
+      "unitText": "YEAR"
+    }
+  }
+}

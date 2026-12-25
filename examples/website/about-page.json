@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "name": "About us",
+  "url": "https://www.example.com/about/",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "Example Company",
+    "url": "https://www.example.com/"
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Structured data extractor (JSON-LD, Microdata, RDFa)</title>
+<meta name="description" content="Paste or upload HTML to extract JSON-LD, Microdata and RDFa, see entities and validation findings, and export them.">
+<link rel="canonical" href="https://dilipkumar06.github.io/schema-markup-templates/pages/extractor.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Structured data extractor (JSON-LD, Microdata, RDFa)">
+<meta property="og:description" content="Paste or upload HTML to extract JSON-LD, Microdata and RDFa, see entities and validation findings, and export them.">
+<meta property="og:url" content="https://dilipkumar06.github.io/schema-markup-templates/pages/extractor.html">
+<meta property="og:image" content="https://dilipkumar06.github.io/schema-markup-templates/assets/images/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/pages/extractor.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> Schema Markup Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<button id="theme" type="button">Theme</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/generator.html">Generator</a></li><li><a href="../pages/validator.html">Validator</a></li><li><a href="../pages/extractor.html" aria-current="page">Extractor</a></li><li><a href="../pages/graph.html">Graph</a></li><li><a href="../pages/bulk.html">Bulk</a></li><li><a href="../pages/compare.html">Compare</a></li><li><a href="../pages/templates.html">Templates</a></li><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Docs</a></li></ul></nav>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The template documentation is readable without it.</p></noscript>
+<h1>Extractor</h1>
+<p>Open the page, view its source, and paste it here. Scripts in the pasted HTML are never run. Fetching by address is not offered because it needs a server.</p>
+<form id="input"><label>HTML source<textarea id="source" rows="12" spellcheck="false" class="code"></textarea></label><div class="row"><label>Or choose an HTML file<input type="file" id="file" accept=".html,.htm,.txt"></label><button type="submit">Extract</button></div></form>
+<div id="result" tabindex="-1" aria-live="polite"></div>
+</main>
+<footer>
+<nav aria-label="Footer"><ul><li><a href="../pages/platforms.html">Platform guides</a></li><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/contribute.html">Contribute</a></li><li><a href="../pages/privacy.html">Privacy</a></li><li><a href="https://github.com/dilipkumar06/schema-markup-templates">Source on GitHub</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with Google or Schema.org.</p>
+</footer>
+</body>
+</html>

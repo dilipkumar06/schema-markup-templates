@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Live stream schema template (JSON-LD)</title>
+<meta name="description" content="Live stream: A live broadcast. Example JSON-LD, properties and Google support status.">
+<link rel="canonical" href="https://dilipkumar06.github.io/schema-markup-templates/pages/templates/live-video.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Live stream schema template (JSON-LD)">
+<meta property="og:description" content="Live stream: A live broadcast. Example JSON-LD, properties and Google support status.">
+<meta property="og:url" content="https://dilipkumar06.github.io/schema-markup-templates/pages/templates/live-video.html">
+<meta property="og:image" content="https://dilipkumar06.github.io/schema-markup-templates/assets/images/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/app.css">
+<script src="../../assets/js/theme.js"></script>
+<script type="module" src="../../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../../"><img src="../../assets/icons/favicon.svg" alt="" width="20" height="20"> Schema Markup Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<button id="theme" type="button">Theme</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../../pages/generator.html">Generator</a></li><li><a href="../../pages/validator.html">Validator</a></li><li><a href="../../pages/extractor.html">Extractor</a></li><li><a href="../../pages/graph.html">Graph</a></li><li><a href="../../pages/bulk.html">Bulk</a></li><li><a href="../../pages/compare.html">Compare</a></li><li><a href="../../pages/templates.html">Templates</a></li><li><a href="../../pages/projects.html">Projects</a></li><li><a href="../../pages/reports.html">Reports</a></li><li><a href="../../pages/docs.html">Docs</a></li></ul></nav>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The template documentation is readable without it.</p></noscript>
+<p><a href="../templates.html">Template library</a></p><h1>Live stream</h1><p class="lead">A live broadcast.</p>
+<dl><dt>Schema type</dt><dd>VideoObject</dd><dt>Category</dt><dd>Media and creative works</dd><dt>Use it for</dt><dd>Live event video.</dd>
+<dt>Google status</dt><dd>Supported search feature: Video</dd><dt>Last reviewed</dt><dd>2026-12-25</dd></dl>
+<p><a class="button" href="../generator.html?t=live-video">Open in generator</a></p>
+<h2>Example</h2><pre tabindex="0"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;VideoObject&quot;,
+  &quot;name&quot;: &quot;Example live stream&quot;,
+  &quot;thumbnailUrl&quot;: &quot;https://www.example.com/images/photo.jpg&quot;,
+  &quot;uploadDate&quot;: &quot;2027-03-15T18:00:00+00:00&quot;,
+  &quot;publication&quot;: {
+    &quot;@type&quot;: &quot;BroadcastEvent&quot;,
+    &quot;isLiveBroadcast&quot;: true,
+    &quot;startDate&quot;: &quot;2027-03-15T18:00:00+00:00&quot;,
+    &quot;endDate&quot;: &quot;2027-03-15T19:00:00+00:00&quot;
+  }
+}
+&lt;/script&gt;</code></pre>
+<div class="scroll" tabindex="0"><table><caption>Properties used in this template</caption><thead><tr><th scope="col">Property</th><th scope="col">On type</th><th scope="col">Expected</th><th scope="col">Google</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td><code>name</code></td><td>VideoObject</td><td>Text</td><td>Required by Google</td><td>The name of the item.</td></tr><tr><td><code>thumbnailUrl</code></td><td>VideoObject</td><td>URL</td><td>Required by Google</td><td>A thumbnail image relevant to the Thing.</td></tr><tr><td><code>uploadDate</code></td><td>VideoObject</td><td>Date, DateTime</td><td>Required by Google</td><td>Date (including time if available) when this media object was uploaded to this site.</td></tr><tr><td><code>publication</code></td><td>VideoObject</td><td>PublicationEvent</td><td>Optional</td><td>A publication event associated with the item.</td></tr><tr><td><code>publication.isLiveBroadcast</code></td><td>BroadcastEvent</td><td>Boolean</td><td>Optional</td><td>True if the broadcast is of a live event.</td></tr><tr><td><code>publication.startDate</code></td><td>BroadcastEvent</td><td>Date, DateTime</td><td>Optional</td><td>The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).</td></tr><tr><td><code>publication.endDate</code></td><td>BroadcastEvent</td><td>Date, DateTime</td><td>Optional</td><td>The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).</td></tr></tbody></table></div>
+<h2>Nested entities</h2><ul><li><code>publication: BroadcastEvent</code></li></ul>
+<h2>How to implement</h2><ol><li>Replace every example value with real information shown on the page. Delete what you cannot fill.</li><li>Add the script element to that page only, in the head or body.</li><li>Check it in the <a href="../validator.html">validator</a> and with Google's Rich Results Test where the feature is supported.</li></ol>
+<h2>References</h2><ul><li><a href="https://schema.org/VideoObject" rel="noopener">Schema.org: VideoObject</a></li><li><a href="https://developers.google.com/search/docs/appearance/structured-data/video" rel="noopener">Google Search Central</a></li></ul>
+</main>
+<footer>
+<nav aria-label="Footer"><ul><li><a href="../../pages/platforms.html">Platform guides</a></li><li><a href="../../pages/faq.html">FAQ</a></li><li><a href="../../pages/changelog.html">Changelog</a></li><li><a href="../../pages/about.html">About</a></li><li><a href="../../pages/contribute.html">Contribute</a></li><li><a href="../../pages/privacy.html">Privacy</a></li><li><a href="https://github.com/dilipkumar06/schema-markup-templates">Source on GitHub</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with Google or Schema.org.</p>
+</footer>
+</body>
+</html>

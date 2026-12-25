@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": "GovernmentOrganization",
+  "name": "Example City Department",
+  "url": "https://www.example.com/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1 Example Street",
+    "addressLocality": "Springfield",
+    "addressRegion": "IL",
+    "postalCode": "62701",
+    "addressCountry": "US"
+  }
+}

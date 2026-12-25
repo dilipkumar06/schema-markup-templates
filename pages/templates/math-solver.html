@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Math solver schema template (JSON-LD)</title>
+<meta name="description" content="Math solver: A tool that solves maths problems. Example JSON-LD, properties and Google support status.">
+<link rel="canonical" href="https://dilipkumar06.github.io/schema-markup-templates/pages/templates/math-solver.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Math solver schema template (JSON-LD)">
+<meta property="og:description" content="Math solver: A tool that solves maths problems. Example JSON-LD, properties and Google support status.">
+<meta property="og:url" content="https://dilipkumar06.github.io/schema-markup-templates/pages/templates/math-solver.html">
+<meta property="og:image" content="https://dilipkumar06.github.io/schema-markup-templates/assets/images/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/app.css">
+<script src="../../assets/js/theme.js"></script>
+<script type="module" src="../../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../../"><img src="../../assets/icons/favicon.svg" alt="" width="20" height="20"> Schema Markup Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<button id="theme" type="button">Theme</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../../pages/generator.html">Generator</a></li><li><a href="../../pages/validator.html">Validator</a></li><li><a href="../../pages/extractor.html">Extractor</a></li><li><a href="../../pages/graph.html">Graph</a></li><li><a href="../../pages/bulk.html">Bulk</a></li><li><a href="../../pages/compare.html">Compare</a></li><li><a href="../../pages/templates.html">Templates</a></li><li><a href="../../pages/projects.html">Projects</a></li><li><a href="../../pages/reports.html">Reports</a></li><li><a href="../../pages/docs.html">Docs</a></li></ul></nav>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The template documentation is readable without it.</p></noscript>
+<p><a href="../templates.html">Template library</a></p><h1>Math solver</h1><p class="lead">A tool that solves maths problems.</p>
+<dl><dt>Schema type</dt><dd>MathSolver</dd><dt>Category</dt><dd>Education</dd><dt>Use it for</dt><dd>Calculator pages.</dd>
+<dt>Google status</dt><dd>Restricted search feature: Math solver</dd><dt>Last reviewed</dt><dd>2026-12-25</dd></dl>
+<p><a class="button" href="../generator.html?t=math-solver">Open in generator</a></p>
+<h2>Example</h2><pre tabindex="0"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: [
+    &quot;MathSolver&quot;,
+    &quot;LearningResource&quot;
+  ],
+  &quot;url&quot;: &quot;https://www.example.com/solver/&quot;,
+  &quot;usageInfo&quot;: &quot;https://www.example.com/privacy/&quot;,
+  &quot;learningResourceType&quot;: &quot;Math solver&quot;,
+  &quot;potentialAction&quot;: {
+    &quot;@type&quot;: &quot;SolveMathAction&quot;,
+    &quot;target&quot;: &quot;https://www.example.com/solve?q={math_expression_string}&quot;,
+    &quot;mathExpression-input&quot;: &quot;required name=math_expression_string&quot;
+  }
+}
+&lt;/script&gt;</code></pre>
+<div class="scroll" tabindex="0"><table><caption>Properties used in this template</caption><thead><tr><th scope="col">Property</th><th scope="col">On type</th><th scope="col">Expected</th><th scope="col">Google</th><th scope="col">Meaning</th></tr></thead><tbody><tr><td><code>url</code></td><td>MathSolver, LearningResource</td><td>URL</td><td>Required by Google</td><td>URL of the item.</td></tr><tr><td><code>usageInfo</code></td><td>MathSolver, LearningResource</td><td>CreativeWork, URL</td><td>Required by Google</td><td>The schema.org usageInfo property indicates further information about a CreativeWork.</td></tr><tr><td><code>learningResourceType</code></td><td>MathSolver, LearningResource</td><td>DefinedTerm, Text</td><td>Required by Google</td><td>The predominant type or kind characterizing the learning resource.</td></tr><tr><td><code>potentialAction</code></td><td>MathSolver, LearningResource</td><td>Action</td><td>Required by Google</td><td>Indicates a potential Action, which describes an idealized action in which this thing would play an &#39;object&#39; role.</td></tr><tr><td><code>potentialAction.target</code></td><td>SolveMathAction</td><td>EntryPoint, URL</td><td>Optional</td><td>Indicates a target EntryPoint, or url, for an Action.</td></tr><tr><td><code>potentialAction.mathExpression-input</code></td><td>SolveMathAction</td><td>SolveMathAction, Text</td><td>Optional</td><td>A mathematical expression (e.g.</td></tr></tbody></table></div>
+<h2>Nested entities</h2><ul><li><code>potentialAction: SolveMathAction</code></li></ul>
+<h2>How to implement</h2><ol><li>Replace every example value with real information shown on the page. Delete what you cannot fill.</li><li>Add the script element to that page only, in the head or body.</li><li>Check it in the <a href="../validator.html">validator</a> and with Google's Rich Results Test where the feature is supported.</li></ol>
+<h2>References</h2><ul><li><a href="https://schema.org/MathSolver" rel="noopener">Schema.org: MathSolver</a></li><li><a href="https://developers.google.com/search/docs/appearance/structured-data/math-solvers" rel="noopener">Google Search Central</a></li></ul>
+</main>
+<footer>
+<nav aria-label="Footer"><ul><li><a href="../../pages/platforms.html">Platform guides</a></li><li><a href="../../pages/faq.html">FAQ</a></li><li><a href="../../pages/changelog.html">Changelog</a></li><li><a href="../../pages/about.html">About</a></li><li><a href="../../pages/contribute.html">Contribute</a></li><li><a href="../../pages/privacy.html">Privacy</a></li><li><a href="https://github.com/dilipkumar06/schema-markup-templates">Source on GitHub</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with Google or Schema.org.</p>
+</footer>
+</body>
+</html>

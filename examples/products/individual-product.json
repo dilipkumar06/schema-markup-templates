@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "IndividualProduct",
+  "name": "Example Product",
+  "image": "https://www.example.com/images/photo.jpg",
+  "description": "Short description of the product.",
+  "serialNumber": "SN-0001",
+  "offers": {
+    "@type": "Offer",
+    "price": "120.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.example.com/buy/"
+  }
+}

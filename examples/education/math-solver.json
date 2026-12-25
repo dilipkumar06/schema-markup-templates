@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "MathSolver",
+    "LearningResource"
+  ],
+  "url": "https://www.example.com/solver/",
+  "usageInfo": "https://www.example.com/privacy/",
+  "learningResourceType": "Math solver",
+  "potentialAction": {
+    "@type": "SolveMathAction",
+    "target": "https://www.example.com/solve?q={math_expression_string}",
+    "mathExpression-input": "required name=math_expression_string"
+  }
+}

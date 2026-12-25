@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "Example Band",
+  "url": "https://www.example.com/",
+  "genre": "Folk",
+  "member": {
+    "@type": "Person",
+    "name": "Jane Example",
+    "url": "https://www.example.com/about/jane/"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MusicRecording",
+  "name": "Example song",
+  "byArtist": {
+    "@type": "MusicGroup",
+    "name": "Example Band"
+  },
+  "duration": "PT3M20S"
+}

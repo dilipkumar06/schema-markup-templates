@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Movie",
+  "name": "Example Film",
+  "image": "https://www.example.com/images/photo.jpg",
+  "dateCreated": "2026-01-15",
+  "director": {
+    "@type": "Person",
+    "name": "Alex Director",
+    "url": "https://www.example.com/about/jane/"
+  }
+}

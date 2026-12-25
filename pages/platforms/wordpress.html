@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>WordPress: how to add JSON-LD</title>
+<meta name="description" content="Structured data on WordPress: where to insert it, avoiding duplicates, dynamic values, products and testing.">
+<link rel="canonical" href="https://dilipkumar06.github.io/schema-markup-templates/pages/platforms/wordpress.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WordPress: how to add JSON-LD">
+<meta property="og:description" content="Structured data on WordPress: where to insert it, avoiding duplicates, dynamic values, products and testing.">
+<meta property="og:url" content="https://dilipkumar06.github.io/schema-markup-templates/pages/platforms/wordpress.html">
+<meta property="og:image" content="https://dilipkumar06.github.io/schema-markup-templates/assets/images/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/app.css">
+<script src="../../assets/js/theme.js"></script>
+<script type="module" src="../../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../../"><img src="../../assets/icons/favicon.svg" alt="" width="20" height="20"> Schema Markup Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<button id="theme" type="button">Theme</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../../pages/generator.html">Generator</a></li><li><a href="../../pages/validator.html">Validator</a></li><li><a href="../../pages/extractor.html">Extractor</a></li><li><a href="../../pages/graph.html">Graph</a></li><li><a href="../../pages/bulk.html">Bulk</a></li><li><a href="../../pages/compare.html">Compare</a></li><li><a href="../../pages/templates.html">Templates</a></li><li><a href="../../pages/projects.html">Projects</a></li><li><a href="../../pages/reports.html">Reports</a></li><li><a href="../../pages/docs.html">Docs</a></li></ul></nav>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The template documentation is readable without it.</p></noscript>
+<p><a href="../platforms.html">Platform guides</a></p><h1>WordPress</h1>
+<h2>Where to insert it</h2><p>Print it in the head with the wp_head hook from a child theme or a small plugin, or use a Custom HTML block for one page.</p><pre tabindex="0"><code>add_action(&#39;wp_head&#39;, function () {
+  if (!is_singular(&#39;post&#39;)) return;
+  $data = [&#39;@context&#39; =&gt; &#39;https://schema.org&#39;, &#39;@type&#39; =&gt; &#39;BlogPosting&#39;, &#39;headline&#39; =&gt; wp_strip_all_tags(get_the_title()),
+           &#39;datePublished&#39; =&gt; get_the_date(&#39;c&#39;), &#39;dateModified&#39; =&gt; get_the_modified_date(&#39;c&#39;)];
+  echo &#39;&lt;script type=&quot;application/ld+json&quot;&gt;&#39; . wp_json_encode($data, JSON_HEX_TAG | JSON_UNESCAPED_SLASHES) . &#39;&lt;/script&gt;&#39;;
+});</code></pre>
+<h2>Avoid duplicate markup and check existing plugins</h2><p>SEO plugins already output Organization, WebSite, Article and Breadcrumb data. View the source first and add only what is missing, or filter the plugin output.</p>
+<h2>Dynamic data</h2><p>Build a PHP array from post fields and print it with wp_json_encode.</p><h2>Products and variants</h2><p>On a store, WooCommerce already outputs Product data.</p>
+<h2>Testing</h2><ol><li>View the rendered page source and search for application/ld+json.</li><li>Paste the source into the <a href="../extractor.html">extractor</a> to see every block and duplicates.</li><li>Run Google's Rich Results Test on the live URL where the type has a search feature.</li><li>Watch the Search Console enhancement reports.</li></ol>
+<h2>Common mistake</h2><p>Pasting the same block into the header template so every page claims to be the same thing.</p><p>Documentation: <a href="https://developer.wordpress.org/reference/hooks/wp_head/" rel="noopener">developer.wordpress.org/reference/hooks/wp_head/</a></p>
+</main>
+<footer>
+<nav aria-label="Footer"><ul><li><a href="../../pages/platforms.html">Platform guides</a></li><li><a href="../../pages/faq.html">FAQ</a></li><li><a href="../../pages/changelog.html">Changelog</a></li><li><a href="../../pages/about.html">About</a></li><li><a href="../../pages/contribute.html">Contribute</a></li><li><a href="../../pages/privacy.html">Privacy</a></li><li><a href="https://github.com/dilipkumar06/schema-markup-templates">Source on GitHub</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with Google or Schema.org.</p>
+</footer>
+</body>
+</html>
