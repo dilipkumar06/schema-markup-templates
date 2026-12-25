@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "about": {
+    "@type": "Thing",
+    "name": "Basic algebra"
+  },
+  "hasPart": [
+    {
+      "@type": "Question",
+      "eduQuestionType": "Flashcard",
+      "text": "What is 2 + 2?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "4"
+      }
+    }
+  ]
+}

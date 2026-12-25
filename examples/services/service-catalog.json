@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Example Maintenance",
+  "provider": {
+    "@type": "Organization",
+    "name": "Example Company",
+    "url": "https://www.example.com/"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Plans",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Monthly",
+        "price": "50.00",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "Yearly",
+        "price": "500.00",
+        "priceCurrency": "USD"
+      }
+    ]
+  }
+}

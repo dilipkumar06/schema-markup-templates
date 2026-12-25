@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FoodService",
+  "name": "Example Catering",
+  "provider": {
+    "@type": "Organization",
+    "name": "Example Company",
+    "url": "https://www.example.com/"
+  },
+  "areaServed": "Springfield"
+}

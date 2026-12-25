@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Occupation",
+  "name": "Web developer",
+  "estimatedSalary": {
+    "@type": "MonetaryAmountDistribution",
+    "name": "base",
+    "currency": "USD",
+    "median": 70000
+  },
+  "occupationLocation": {
+    "@type": "Country",
+    "name": "USA"
+  }
+}

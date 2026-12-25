@@ -1,0 +1,16 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Example webinar",
+  "startDate": "2027-03-15T18:00:00+00:00",
+  "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+  "location": {
+    "@type": "VirtualLocation",
+    "url": "https://www.example.com/webinar/"
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "Example Company",
+    "url": "https://www.example.com/"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastEpisode",
+  "name": "Example podcast episode",
+  "url": "https://www.example.com/podcast/1",
+  "datePublished": "2026-01-15",
+  "partOfSeries": {
+    "@type": "PodcastSeries",
+    "name": "Example Podcast"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FinancialProduct",
+  "name": "Example Savings Account",
+  "provider": {
+    "@type": "Organization",
+    "name": "Example Bank",
+    "url": "https://www.example.com/"
+  },
+  "interestRate": 3.5,
+  "feesAndCommissionsSpecification": "https://www.example.com/fees/"
+}

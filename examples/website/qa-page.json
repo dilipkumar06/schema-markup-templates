@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "QAPage",
+  "mainEntity": {
+    "@type": "Question",
+    "name": "How do I reset it?",
+    "text": "Full question.",
+    "answerCount": 1,
+    "datePublished": "2026-01-15T09:00:00+00:00",
+    "author": {
+      "@type": "Person",
+      "name": "Jane Example",
+      "url": "https://www.example.com/about/jane/"
+    },
+    "suggestedAnswer": {
+      "@type": "Answer",
+      "text": "Hold the button for ten seconds.",
+      "url": "https://www.example.com/q/1#a1",
+      "datePublished": "2026-01-16T09:00:00+00:00",
+      "author": {
+        "@type": "Person",
+        "name": "Sam Reply",
+        "url": "https://www.example.com/about/jane/"
+      },
+      "upvoteCount": 3
+    }
+  }
+}

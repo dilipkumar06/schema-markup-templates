@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOccupationalProgram",
+  "name": "Example Diploma",
+  "provider": {
+    "@type": "Organization",
+    "name": "Example Institute",
+    "url": "https://www.example.com/"
+  },
+  "timeToComplete": "P1Y",
+  "occupationalCategory": "Web development"
+}

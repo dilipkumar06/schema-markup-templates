@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  "name": "Example Foundation",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/logo.png",
+  "areaServed": "United States",
+  "sameAs": [
+    "https://www.linkedin.com/company/example-foundation"
+  ]
+}

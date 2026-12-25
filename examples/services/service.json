@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Example Service",
+  "serviceType": "Website audit",
+  "description": "What is included.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Example Company",
+    "url": "https://www.example.com/"
+  },
+  "areaServed": "United States",
+  "offers": {
+    "@type": "Offer",
+    "price": "150.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.example.com/buy/"
+  }
+}

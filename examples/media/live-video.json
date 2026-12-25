@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Example live stream",
+  "thumbnailUrl": "https://www.example.com/images/photo.jpg",
+  "uploadDate": "2027-03-15T18:00:00+00:00",
+  "publication": {
+    "@type": "BroadcastEvent",
+    "isLiveBroadcast": true,
+    "startDate": "2027-03-15T18:00:00+00:00",
+    "endDate": "2027-03-15T19:00:00+00:00"
+  }
+}

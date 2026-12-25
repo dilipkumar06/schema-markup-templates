@@ -1,0 +1,9 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Example lesson",
+  "learningResourceType": "Lesson plan",
+  "educationalLevel": "Beginner",
+  "url": "https://www.example.com/lesson/",
+  "inLanguage": "en"
+}

@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "Example creative work",
+  "author": {
+    "@type": "Person",
+    "name": "Jane Example",
+    "url": "https://www.example.com/about/jane/"
+  },
+  "datePublished": "2026-01-15",
+  "license": "https://www.example.com/license/"
+}

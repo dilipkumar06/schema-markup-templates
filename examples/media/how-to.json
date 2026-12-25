@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to replace a filter",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "text": "Switch the unit off."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Pull out the old filter."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "GovernmentService",
+  "name": "Example Permit",
+  "serviceType": "Parking permit",
+  "serviceOperator": {
+    "@type": "GovernmentOrganization",
+    "name": "Example City"
+  },
+  "areaServed": "Springfield"
+}

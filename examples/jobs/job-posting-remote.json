@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "JobPosting",
+  "title": "Example Job Title",
+  "description": "<p>Duties, requirements and benefits.</p>",
+  "datePosted": "2026-12-01",
+  "validThrough": "2027-01-31T23:59",
+  "employmentType": "FULL_TIME",
+  "hiringOrganization": {
+    "@type": "Organization",
+    "name": "Example Company",
+    "sameAs": "https://www.example.com/"
+  },
+  "jobLocationType": "TELECOMMUTE",
+  "applicantLocationRequirements": {
+    "@type": "Country",
+    "name": "USA"
+  },
+  "jobLocation": {
+    "@type": "Place",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "US"
+    }
+  }
+}

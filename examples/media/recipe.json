@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Example soup",
+  "image": [
+    "https://www.example.com/images/photo.jpg"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Jane Example",
+    "url": "https://www.example.com/about/jane/"
+  },
+  "datePublished": "2026-01-15",
+  "description": "A short description.",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "totalTime": "PT30M",
+  "recipeYield": "4 servings",
+  "recipeCategory": "Dinner",
+  "recipeCuisine": "French",
+  "keywords": "soup",
+  "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "220 calories"
+  },
+  "recipeIngredient": [
+    "2 onions",
+    "1 litre stock"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Chop the onions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Simmer in the stock."
+    }
+  ]
+}

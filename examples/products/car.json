@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Car",
+  "name": "2024 Example Sedan",
+  "image": "https://www.example.com/images/photo.jpg",
+  "vehicleModelDate": "2024-01-01",
+  "mileageFromOdometer": {
+    "@type": "QuantitativeValue",
+    "value": 12000,
+    "unitCode": "SMI"
+  },
+  "brand": {
+    "@type": "Brand",
+    "name": "Example Motors"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "18500.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.example.com/buy/"
+  }
+}
