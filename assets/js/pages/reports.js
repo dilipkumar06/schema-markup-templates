@@ -1,0 +1,31 @@
+import { $, el, announce, download, jsonFromInput, handoff, state, persist, loadVocab } from '../common.js';
+import * as report from '../lib/report.js';
+import { validate } from '../lib/validate.js';
+import { toPDF } from '../lib/pdf.js';
+
+const vocab = await loadVocab();
+async function current() {
+  if (!$('#source').value.trim()) return null;
+  return report.build({ result: validate(await jsonFromInput($('#source').value), vocab), url: $('#url').value.trim(), brand: $('#brand').value.trim() });
+}
+async function preview() {
+  const r = await current();
+  // bodyHTML escapes every value it receives.
+  if (r) $('#preview').innerHTML = report.bodyHTML(r); else $('#preview').replaceChildren(el('p', {}, 'Paste JSON-LD to see the report.'));
+}
+const FORMATS = { pdf: [(r) => toPDF(report.forPdf(r)), 'application/pdf'], csv: [report.toCSV, 'text/csv'], json: [report.toJSON, 'application/json'], md: [report.toMarkdown, 'text/markdown'], html: [report.toHTML, 'text/html'] };
+$('#report').addEventListener('input', () => { state().brand = $('#brand').value; persist(); preview(); });
+$('#report').addEventListener('submit', (e) => e.preventDefault());
+$('#report').addEventListener('click', async (e) => {
+  const format = e.target.dataset.format;
+  if (!format) return;
+  const r = await current();
+  if (!r) return announce('Paste JSON-LD first.', true);
+  if (format === 'print') return print();
+  const [make, type] = FORMATS[format];
+  download(`structured-data-report.${format}`, make(r), type);
+  announce(`${format.toUpperCase()} report created.`);
+});
+$('#brand').value = state().brand;
+$('#source').value = handoff.take();
+preview();
