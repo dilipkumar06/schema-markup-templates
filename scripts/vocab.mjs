@@ -5,10 +5,18 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const graph = JSON.parse(readFileSync(process.argv[2], 'utf8'))['@graph'];
 const list = (v) => (v == null ? [] : Array.isArray(v) ? v : [v]);
 const short = (v) => String(v?.['@id'] ?? v).replace(/^schema:/, '');
+// First sentence of a description as plain text: no HTML, Markdown or wiki markup.
 const text = (c) => {
-  const s = String(c?.['@value'] ?? c ?? '').replace(/<[^>]+>/g, '').replace(/\[\[|\]\]/g, '').replace(/\s+/g, ' ').trim();
-  const first = s.split(/(?<=\.)\s/)[0];
-  return first.length > 140 ? `${first.slice(0, 137)}...` : first;
+  const s = String(c?.['@value'] ?? c ?? '')
+    .replace(/\\n/g, ' ')
+    .replace(/<[^>]+>/g, '')
+    .replace(/\[\[|\]\]/g, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/\x60|\*\*|__/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const first = s.split(/(?<!\b(?:e\.g|i\.e|etc|vs)\.)(?<=\.)\s+(?=[A-Z])/)[0];
+  return first.length > 240 ? first.slice(0, 237).replace(/\s+\S*$/, '') + '…' : first;
 };
 
 const out = { classes: {}, props: {}, members: {}, datatypes: ['Text', 'Number', 'Boolean', 'Date', 'DateTime', 'Time', 'DataType'] };

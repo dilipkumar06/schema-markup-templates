@@ -11,7 +11,7 @@ async function current() {
 async function preview() {
   const r = await current();
   // bodyHTML escapes every value it receives.
-  if (r) $('#preview').innerHTML = report.bodyHTML(r); else $('#preview').replaceChildren(el('p', {}, 'Paste JSON-LD to see the report.'));
+  if (r) $('#preview').innerHTML = report.bodyHTML(r).replace('<h1>', '<h2>').replace('</h1>', '</h2>'); else $('#preview').replaceChildren(el('p', {}, 'Paste JSON-LD to see the report.'));
 }
 const FORMATS = { pdf: [(r) => toPDF(report.forPdf(r)), 'application/pdf'], csv: [report.toCSV, 'text/csv'], json: [report.toJSON, 'application/json'], md: [report.toMarkdown, 'text/markdown'], html: [report.toHTML, 'text/html'] };
 $('#report').addEventListener('input', () => { state().brand = $('#brand').value; persist(); preview(); });

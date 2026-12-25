@@ -100,7 +100,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The official name of the organization, e.g.",
+   "description": "The official name of the organization, e.g. the registered company name.",
    "level": "Optional"
   },
   {
@@ -203,7 +203,7 @@
    "expects": [
     "QuantitativeValue"
    ],
-   "description": "The number of employees in an organization, e.g.",
+   "description": "The number of employees in an organization, e.g. business.",
    "level": "Optional"
   },
   {
@@ -216,7 +216,7 @@
     "StructuredValue",
     "Text"
    ],
-   "description": "The value of a QuantitativeValue (including Observation) or property value node.\\n\\n* For QuantitativeValue and MonetaryAmount, the recom...",
+   "description": "The value of a QuantitativeValue (including Observation) or property value node. * For QuantitativeValue and MonetaryAmount, the recommended type for values is 'Number'. * For PropertyValue, it can be 'Text', 'Number', 'Boolean',…",
    "level": "Optional"
   }
  ],
@@ -675,7 +675,7 @@
     "Text",
     "URL"
    ],
-   "description": "A type of sport (e.g.",
+   "description": "A type of sport (e.g. Baseball).",
    "level": "Optional"
   },
   {
@@ -969,7 +969,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -1140,7 +1140,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   },
   {
@@ -1342,7 +1342,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -1513,7 +1513,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -1684,7 +1684,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -1855,7 +1855,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -2026,7 +2026,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -2197,7 +2197,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -2368,7 +2368,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -2539,7 +2539,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -2710,7 +2710,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -2881,7 +2881,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -3052,7 +3052,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -3223,7 +3223,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -3394,7 +3394,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -3565,7 +3565,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -3736,7 +3736,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -3907,7 +3907,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -4078,7 +4078,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -4249,7 +4249,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -4420,7 +4420,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -4591,7 +4591,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -4762,7 +4762,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -4933,7 +4933,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -5104,7 +5104,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -5275,7 +5275,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -5446,7 +5446,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -5617,7 +5617,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -5788,7 +5788,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -5959,7 +5959,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -6130,7 +6130,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The price range of the business, for example ```$$$```.",
+   "description": "The price range of the business, for example $$$.",
    "level": "Recommended by Google"
   }
  ],
@@ -6170,7 +6170,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The Stock Keeping Unit (SKU), i.e.",
+   "description": "The Stock Keeping Unit (SKU), i.e. a merchant-specific identifier for a product or service, or the product to which the offer refers.",
    "level": "Optional"
   },
   {
@@ -6199,7 +6199,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Required by Google"
   },
   {
@@ -6209,7 +6209,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -6218,7 +6218,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -6276,7 +6276,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The Stock Keeping Unit (SKU), i.e.",
+   "description": "The Stock Keeping Unit (SKU), i.e. a merchant-specific identifier for a product or service, or the product to which the offer refers.",
    "level": "Optional"
   },
   {
@@ -6295,7 +6295,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Required by Google"
   },
   {
@@ -6305,7 +6305,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -6314,7 +6314,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -6332,7 +6332,7 @@
    "expects": [
     "OfferItemCondition"
    ],
-   "description": "A predefined value from OfferItemCondition specifying the condition of the product or service, or the products or services included in th...",
+   "description": "A predefined value from OfferItemCondition specifying the condition of the product or service, or the products or services included in the offer.",
    "level": "Optional"
   },
   {
@@ -6373,7 +6373,7 @@
     "StructuredValue",
     "Text"
    ],
-   "description": "The value of a QuantitativeValue (including Observation) or property value node.\\n\\n* For QuantitativeValue and MonetaryAmount, the recom...",
+   "description": "The value of a QuantitativeValue (including Observation) or property value node. * For QuantitativeValue and MonetaryAmount, the recommended type for values is 'Number'. * For PropertyValue, it can be 'Text', 'Number', 'Boolean',…",
    "level": "Optional"
   },
   {
@@ -6382,7 +6382,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency in which the monetary amount is expressed.\\n\\nUse standard formats: [ISO 4217 currency format](http://en.wikipedia.org/wiki/...",
+   "description": "The currency in which the monetary amount is expressed.",
    "level": "Optional"
   },
   {
@@ -6490,7 +6490,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Optional"
   },
   {
@@ -6555,7 +6555,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Optional"
   },
   {
@@ -6625,7 +6625,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Required by Google"
   },
   {
@@ -6635,7 +6635,7 @@
     "Number",
     "Text"
    ],
-   "description": "The lowest price of all offers available.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT N...",
+   "description": "The lowest price of all offers available.",
    "level": "Optional"
   },
   {
@@ -6645,7 +6645,7 @@
     "Number",
     "Text"
    ],
-   "description": "The highest price of all offers available.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT ...",
+   "description": "The highest price of all offers available.",
    "level": "Optional"
   },
   {
@@ -6654,7 +6654,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -6713,7 +6713,7 @@
     "PropertyValue",
     "Text"
    ],
-   "description": "Indicates the property or properties by which the variants in a ProductGroup vary, e.g.",
+   "description": "Indicates the property or properties by which the variants in a ProductGroup vary, e.g. their size, color etc. Schema.org properties can be referenced by their short name e.g. \"color\"; terms defined elsewhere can be referenced with…",
    "level": "Recommended by Google"
   },
   {
@@ -6759,7 +6759,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The Stock Keeping Unit (SKU), i.e.",
+   "description": "The Stock Keeping Unit (SKU), i.e. a merchant-specific identifier for a product or service, or the product to which the offer refers.",
    "level": "Optional"
   },
   {
@@ -6788,7 +6788,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Optional"
   },
   {
@@ -6798,7 +6798,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -6807,7 +6807,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -6866,7 +6866,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Required by Google"
   },
   {
@@ -6876,7 +6876,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -6885,7 +6885,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -6894,7 +6894,7 @@
    "expects": [
     "OfferItemCondition"
    ],
-   "description": "A predefined value from OfferItemCondition specifying the condition of the product or service, or the products or services included in th...",
+   "description": "A predefined value from OfferItemCondition specifying the condition of the product or service, or the products or services included in the offer.",
    "level": "Optional"
   },
   {
@@ -6944,7 +6944,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Required by Google"
   },
   {
@@ -6954,7 +6954,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -6963,7 +6963,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -7024,7 +7024,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Required by Google"
   },
   {
@@ -7034,7 +7034,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -7043,7 +7043,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -7071,7 +7071,7 @@
     "PriceTypeEnumeration",
     "Text"
    ],
-   "description": "Defines the type of a price specified for an offered product, for example a list price, a (temporary) sale price or a manufacturer sugges...",
+   "description": "Defines the type of a price specified for an offered product, for example a list price, a (temporary) sale price or a manufacturer suggested retail price.",
    "level": "Optional"
   },
   {
@@ -7081,7 +7081,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -7090,7 +7090,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   }
  ],
@@ -7129,7 +7129,7 @@
    "expects": [
     "QuantitativeValue"
    ],
-   "description": "The total distance travelled by the particular vehicle since its initial production, as read from its odometer.\\n\\nTypical unit code(s): ...",
+   "description": "The total distance travelled by the particular vehicle since its initial production, as read from its odometer.",
    "level": "Optional"
   },
   {
@@ -7142,7 +7142,7 @@
     "StructuredValue",
     "Text"
    ],
-   "description": "The value of a QuantitativeValue (including Observation) or property value node.\\n\\n* For QuantitativeValue and MonetaryAmount, the recom...",
+   "description": "The value of a QuantitativeValue (including Observation) or property value node. * For QuantitativeValue and MonetaryAmount, the recommended type for values is 'Number'. * For PropertyValue, it can be 'Text', 'Number', 'Boolean',…",
    "level": "Optional"
   },
   {
@@ -7181,7 +7181,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Required by Google"
   },
   {
@@ -7191,7 +7191,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -7200,7 +7200,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -7268,7 +7268,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Required by Google"
   },
   {
@@ -7278,7 +7278,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -7287,7 +7287,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -7327,7 +7327,7 @@
     "Text",
     "Thing"
    ],
-   "description": "For itemListElement values, you can use simple strings (e.g.",
+   "description": "For itemListElement values, you can use simple strings (e.g. \"Peter\", \"Paul\", \"Mary\"), existing entities, or use ListItem.",
    "level": "Optional"
   },
   {
@@ -7346,7 +7346,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -7355,7 +7355,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   }
  ],
@@ -8414,7 +8414,7 @@
    "expects": [
     "CssSelectorType"
    ],
-   "description": "A CSS selector, e.g.",
+   "description": "A CSS selector, e.g. of a SpeakableSpecification or WebPageElement.",
    "level": "Optional"
   }
  ],
@@ -8616,7 +8616,7 @@
     "SpeakableSpecification",
     "URL"
    ],
-   "description": "Indicates sections of a Web page that are particularly 'speakable' in the sense of being highlighted as being especially appropriate for ...",
+   "description": "Indicates sections of a Web page that are particularly 'speakable' in the sense of being highlighted as being especially appropriate for text-to-speech conversion.",
    "level": "Optional"
   },
   {
@@ -8625,7 +8625,7 @@
    "expects": [
     "CssSelectorType"
    ],
-   "description": "A CSS selector, e.g.",
+   "description": "A CSS selector, e.g. of a SpeakableSpecification or WebPageElement.",
    "level": "Optional"
   },
   {
@@ -8997,7 +8997,7 @@
     "Answer",
     "ItemList"
    ],
-   "description": "An answer (possibly one of several, possibly incorrect) to a Question, e.g.",
+   "description": "An answer (possibly one of several, possibly incorrect) to a Question, e.g. on a Question/Answer site.",
    "level": "Required by Google"
   },
   {
@@ -9075,7 +9075,7 @@
     "Text",
     "Thing"
    ],
-   "description": "For itemListElement values, you can use simple strings (e.g.",
+   "description": "For itemListElement values, you can use simple strings (e.g. \"Peter\", \"Paul\", \"Mary\"), existing entities, or use ListItem.",
    "level": "Required by Google"
   },
   {
@@ -9103,7 +9103,7 @@
    "expects": [
     "Thing"
    ],
-   "description": "An entity represented by an entry in a list or data feed (e.g.",
+   "description": "An entity represented by an entry in a list or data feed (e.g. an 'artist' in a list of 'artists').",
    "level": "Optional"
   }
  ],
@@ -9116,7 +9116,7 @@
     "Text",
     "Thing"
    ],
-   "description": "For itemListElement values, you can use simple strings (e.g.",
+   "description": "For itemListElement values, you can use simple strings (e.g. \"Peter\", \"Paul\", \"Mary\"), existing entities, or use ListItem.",
    "level": "Required by Google"
   },
   {
@@ -9330,7 +9330,7 @@
     "Thing",
     "URL"
    ],
-   "description": "Of a Person, and less typically of an Organization, to indicate a topic that is known about - suggesting possible expertise but not imply...",
+   "description": "Of a Person, and less typically of an Organization, to indicate a topic that is known about - suggesting possible expertise but not implying it.",
    "level": "Optional"
   },
   {
@@ -9427,7 +9427,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Required by Google"
   },
   {
@@ -9437,7 +9437,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The end date and time of the item (in ISO 8601 date format).",
    "level": "Recommended by Google"
   },
   {
@@ -9591,7 +9591,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Recommended by Google"
   },
   {
@@ -9601,7 +9601,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -9610,7 +9610,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -9649,7 +9649,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Required by Google"
   },
   {
@@ -9659,7 +9659,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The end date and time of the item (in ISO 8601 date format).",
    "level": "Recommended by Google"
   },
   {
@@ -9813,7 +9813,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Recommended by Google"
   },
   {
@@ -9823,7 +9823,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -9832,7 +9832,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -9871,7 +9871,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Required by Google"
   },
   {
@@ -9881,7 +9881,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The end date and time of the item (in ISO 8601 date format).",
    "level": "Recommended by Google"
   },
   {
@@ -10035,7 +10035,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Recommended by Google"
   },
   {
@@ -10045,7 +10045,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -10054,7 +10054,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -10112,7 +10112,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Required by Google"
   },
   {
@@ -10122,7 +10122,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The end date and time of the item (in ISO 8601 date format).",
    "level": "Recommended by Google"
   },
   {
@@ -10276,7 +10276,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Recommended by Google"
   },
   {
@@ -10286,7 +10286,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -10295,7 +10295,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -10353,7 +10353,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Required by Google"
   },
   {
@@ -10363,7 +10363,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The end date and time of the item (in ISO 8601 date format).",
    "level": "Recommended by Google"
   },
   {
@@ -10517,7 +10517,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Recommended by Google"
   },
   {
@@ -10527,7 +10527,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -10536,7 +10536,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -10575,7 +10575,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Required by Google"
   },
   {
@@ -10585,7 +10585,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The end date and time of the item (in ISO 8601 date format).",
    "level": "Recommended by Google"
   },
   {
@@ -10739,7 +10739,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Recommended by Google"
   },
   {
@@ -10749,7 +10749,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -10758,7 +10758,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -10797,7 +10797,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Required by Google"
   },
   {
@@ -10807,7 +10807,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The end date and time of the item (in ISO 8601 date format).",
    "level": "Recommended by Google"
   },
   {
@@ -10961,7 +10961,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Recommended by Google"
   },
   {
@@ -10971,7 +10971,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -10980,7 +10980,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -11019,7 +11019,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Required by Google"
   },
   {
@@ -11029,7 +11029,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The end date and time of the item (in ISO 8601 date format).",
    "level": "Recommended by Google"
   },
   {
@@ -11183,7 +11183,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Recommended by Google"
   },
   {
@@ -11193,7 +11193,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -11202,7 +11202,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -11241,7 +11241,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Required by Google"
   },
   {
@@ -11251,7 +11251,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The end date and time of the item (in ISO 8601 date format).",
    "level": "Recommended by Google"
   },
   {
@@ -11405,7 +11405,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Recommended by Google"
   },
   {
@@ -11415,7 +11415,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -11424,7 +11424,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -11463,7 +11463,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Required by Google"
   },
   {
@@ -11580,7 +11580,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Optional"
   },
   {
@@ -11603,7 +11603,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -11612,7 +11612,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -11631,7 +11631,7 @@
     "Text",
     "URL"
    ],
-   "description": "The medium or means of delivery of the course instance or the mode of study, either as a text label (e.g.",
+   "description": "The medium or means of delivery of the course instance or the mode of study, either as a text label (e.g. \"online\", \"onsite\" or \"blended\"; \"synchronous\" or \"asynchronous\"; \"full-time\" or \"part-time\") or as a URL reference to a term from…",
    "level": "Optional"
   },
   {
@@ -11653,7 +11653,7 @@
     "Text",
     "Thing"
    ],
-   "description": "For itemListElement values, you can use simple strings (e.g.",
+   "description": "For itemListElement values, you can use simple strings (e.g. \"Peter\", \"Paul\", \"Mary\"), existing entities, or use ListItem.",
    "level": "Required by Google"
   },
   {
@@ -11761,7 +11761,7 @@
    "expects": [
     "Text"
    ],
-   "description": "For questions that are part of learning resources (e.g.",
+   "description": "For questions that are part of learning resources (e.g. Quiz), eduQuestionType indicates the format of question being given.",
    "level": "Optional"
   },
   {
@@ -11849,7 +11849,7 @@
     "SolveMathAction",
     "Text"
    ],
-   "description": "A mathematical expression (e.g.",
+   "description": "A mathematical expression (e.g. 'x^2-3x=0') that may be solved for a specific variable, simplified, or transformed.",
    "level": "Optional"
   }
  ],
@@ -11956,7 +11956,7 @@
     "CategoryCode",
     "Text"
    ],
-   "description": "A category describing the job, preferably using a term from a taxonomy such as [BLS O*NET-SOC](http://www.onetcenter.org/taxonomy.html), ...",
+   "description": "A category describing the job, preferably using a term from a taxonomy such as BLS O*NET-SOC, ISCO-08 or similar, with the property repeated for each applicable value.",
    "level": "Optional"
   }
  ],
@@ -12006,7 +12006,7 @@
    "expects": [
     "Text"
    ],
-   "description": "Type of employment (e.g.",
+   "description": "Type of employment (e.g. full-time, part-time, contract, temporary, seasonal, internship).",
    "level": "Recommended by Google"
   },
   {
@@ -12120,7 +12120,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency in which the monetary amount is expressed.\\n\\nUse standard formats: [ISO 4217 currency format](http://en.wikipedia.org/wiki/...",
+   "description": "The currency in which the monetary amount is expressed.",
    "level": "Optional"
   },
   {
@@ -12133,7 +12133,7 @@
     "StructuredValue",
     "Text"
    ],
-   "description": "The value of a QuantitativeValue (including Observation) or property value node.\\n\\n* For QuantitativeValue and MonetaryAmount, the recom...",
+   "description": "The value of a QuantitativeValue (including Observation) or property value node. * For QuantitativeValue and MonetaryAmount, the recommended type for values is 'Number'. * For PropertyValue, it can be 'Text', 'Number', 'Boolean',…",
    "level": "Optional"
   },
   {
@@ -12146,7 +12146,7 @@
     "StructuredValue",
     "Text"
    ],
-   "description": "The value of a QuantitativeValue (including Observation) or property value node.\\n\\n* For QuantitativeValue and MonetaryAmount, the recom...",
+   "description": "The value of a QuantitativeValue (including Observation) or property value node. * For QuantitativeValue and MonetaryAmount, the recommended type for values is 'Number'. * For PropertyValue, it can be 'Text', 'Number', 'Boolean',…",
    "level": "Optional"
   },
   {
@@ -12205,7 +12205,7 @@
    "expects": [
     "Text"
    ],
-   "description": "Type of employment (e.g.",
+   "description": "Type of employment (e.g. full-time, part-time, contract, temporary, seasonal, internship).",
    "level": "Recommended by Google"
   },
   {
@@ -12242,7 +12242,7 @@
    "expects": [
     "Text"
    ],
-   "description": "A description of the job location (e.g.",
+   "description": "A description of the job location (e.g. TELECOMMUTE for telecommute jobs).",
    "level": "Required by Google"
   },
   {
@@ -12328,7 +12328,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Required by Google"
   },
   {
@@ -12368,7 +12368,7 @@
     "MonetaryAmountDistribution",
     "Number"
    ],
-   "description": "An estimated salary for a job posting or occupation, based on a variety of variables including, but not limited to industry, job title, a...",
+   "description": "An estimated salary for a job posting or occupation, based on a variety of variables including, but not limited to industry, job title, and location.",
    "level": "Optional"
   },
   {
@@ -12386,7 +12386,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency in which the monetary amount is expressed.\\n\\nUse standard formats: [ISO 4217 currency format](http://en.wikipedia.org/wiki/...",
+   "description": "The currency in which the monetary amount is expressed.",
    "level": "Optional"
   },
   {
@@ -12548,7 +12548,7 @@
    "expects": [
     "Rating"
    ],
-   "description": "An official rating for a lodging business or food establishment, e.g.",
+   "description": "An official rating for a lodging business or food establishment, e.g. from national associations or standards bodies.",
    "level": "Optional"
   },
   {
@@ -12558,7 +12558,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Optional"
   },
   {
@@ -12978,7 +12978,7 @@
     "Text",
     "URL"
    ],
-   "description": "The identifier property represents any kind of identifier for any kind of Thing, such as ISBNs, GTIN codes, UUIDs etc.",
+   "description": "The identifier property represents any kind of identifier for any kind of Thing, such as ISBNs, GTIN codes, UUIDs etc. Schema.org provides dedicated properties for representing many of these, either as textual strings or as URL (URI) links.",
    "level": "Optional"
   },
   {
@@ -13096,7 +13096,7 @@
     "StructuredValue",
     "Text"
    ],
-   "description": "The value of a QuantitativeValue (including Observation) or property value node.\\n\\n* For QuantitativeValue and MonetaryAmount, the recom...",
+   "description": "The value of a QuantitativeValue (including Observation) or property value node. * For QuantitativeValue and MonetaryAmount, the recommended type for values is 'Number'. * For PropertyValue, it can be 'Text', 'Number', 'Boolean',…",
    "level": "Optional"
   },
   {
@@ -13282,7 +13282,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Optional"
   },
   {
@@ -13292,7 +13292,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -13301,7 +13301,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -13530,7 +13530,7 @@
     "Text",
     "URL"
    ],
-   "description": "Type of software application, e.g.",
+   "description": "Type of software application, e.g. 'Game, Multimedia'.",
    "level": "Recommended by Google"
   },
   {
@@ -13540,7 +13540,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Optional"
   },
   {
@@ -13550,7 +13550,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Required by Google"
   },
   {
@@ -13559,7 +13559,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -13578,7 +13578,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Optional"
   },
   {
@@ -13618,7 +13618,7 @@
     "Text",
     "URL"
    ],
-   "description": "Type of software application, e.g.",
+   "description": "Type of software application, e.g. 'Game, Multimedia'.",
    "level": "Recommended by Google"
   },
   {
@@ -13628,7 +13628,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Optional"
   },
   {
@@ -13638,7 +13638,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Required by Google"
   },
   {
@@ -13647,7 +13647,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -13666,7 +13666,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Optional"
   },
   {
@@ -13706,7 +13706,7 @@
     "Text",
     "URL"
    ],
-   "description": "Type of software application, e.g.",
+   "description": "Type of software application, e.g. 'Game, Multimedia'.",
    "level": "Recommended by Google"
   },
   {
@@ -13716,7 +13716,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Optional"
   },
   {
@@ -13726,7 +13726,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Required by Google"
   },
   {
@@ -13735,7 +13735,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -13754,7 +13754,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Optional"
   },
   {
@@ -13806,7 +13806,7 @@
     "Text",
     "URL"
    ],
-   "description": "Type of software application, e.g.",
+   "description": "Type of software application, e.g. 'Game, Multimedia'.",
    "level": "Recommended by Google"
   },
   {
@@ -13816,7 +13816,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Optional"
   },
   {
@@ -13826,7 +13826,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Required by Google"
   },
   {
@@ -13835,7 +13835,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -13872,7 +13872,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Optional"
   },
   {
@@ -13942,7 +13942,7 @@
     "GovernmentBenefitsType",
     "Text"
    ],
-   "description": "The type of service being offered, e.g.",
+   "description": "The type of service being offered, e.g. veterans' benefits, emergency relief, etc.",
    "level": "Optional"
   },
   {
@@ -14002,7 +14002,7 @@
     "Demand",
     "Offer"
    ],
-   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away ti...",
+   "description": "An offer to provide this item&#x2014;for example, an offer to sell a product, rent the DVD of a movie, perform a service, or give away tickets to an event.",
    "level": "Optional"
   },
   {
@@ -14012,7 +14012,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -14021,7 +14021,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -14107,7 +14107,7 @@
     "Text",
     "Thing"
    ],
-   "description": "For itemListElement values, you can use simple strings (e.g.",
+   "description": "For itemListElement values, you can use simple strings (e.g. \"Peter\", \"Paul\", \"Mary\"), existing entities, or use ListItem.",
    "level": "Optional"
   },
   {
@@ -14126,7 +14126,7 @@
     "Number",
     "Text"
    ],
-   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.\\n\\nUsage guidelines:\\n\\n* Use...",
+   "description": "The offer price of a product, or of a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   },
   {
@@ -14135,7 +14135,7 @@
    "expects": [
     "Text"
    ],
-   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.\\n\\nUse standard formats: [ISO 4217 ...",
+   "description": "The currency of the price, or a price component when attached to PriceSpecification and its subtypes.",
    "level": "Optional"
   }
  ],
@@ -14346,7 +14346,7 @@
     "GovernmentBenefitsType",
     "Text"
    ],
-   "description": "The type of service being offered, e.g.",
+   "description": "The type of service being offered, e.g. veterans' benefits, emergency relief, etc.",
    "level": "Optional"
   },
   {
@@ -14415,7 +14415,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Required by Google"
   },
   {
@@ -14512,7 +14512,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Required by Google"
   },
   {
@@ -14654,7 +14654,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Required by Google"
   },
   {
@@ -14745,7 +14745,7 @@
     "Text",
     "Thing"
    ],
-   "description": "For itemListElement values, you can use simple strings (e.g.",
+   "description": "For itemListElement values, you can use simple strings (e.g. \"Peter\", \"Paul\", \"Mary\"), existing entities, or use ListItem.",
    "level": "Optional"
   },
   {
@@ -14787,7 +14787,7 @@
     "Text",
     "Thing"
    ],
-   "description": "For itemListElement values, you can use simple strings (e.g.",
+   "description": "For itemListElement values, you can use simple strings (e.g. \"Peter\", \"Paul\", \"Mary\"), existing entities, or use ListItem.",
    "level": "Optional"
   },
   {
@@ -14873,7 +14873,7 @@
     "Number",
     "Text"
    ],
-   "description": "The rating for the content.\\n\\nUsage guidelines:\\n\\n* Use values from 0123456789 (Unicode 'DIGIT ZERO' (U+0030) to 'DIGIT NINE' (U+0039))...",
+   "description": "The rating for the content.",
    "level": "Optional"
   },
   {
@@ -14942,7 +14942,7 @@
     "Duration",
     "QuantitativeValue"
    ],
-   "description": "The duration of the item (movie, audio recording, event, etc.) in [ISO 8601 duration format](http://en.wikipedia.org/wiki/ISO_8601).",
+   "description": "The duration of the item (movie, audio recording, event, etc.) in ISO 8601 duration format.",
    "level": "Recommended by Google"
   },
   {
@@ -15095,7 +15095,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The start date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The start date and time of the item (in ISO 8601 date format).",
    "level": "Optional"
   },
   {
@@ -15105,7 +15105,7 @@
     "Date",
     "DateTime"
    ],
-   "description": "The end date and time of the item (in [ISO 8601 date format](http://en.wikipedia.org/wiki/ISO_8601)).",
+   "description": "The end date and time of the item (in ISO 8601 date format).",
    "level": "Optional"
   }
  ],
@@ -15182,7 +15182,7 @@
    "expects": [
     "Text"
    ],
-   "description": "Text of a notice appropriate for describing the copyright aspects of this Creative Work, ideally indicating the owner of the copyright fo...",
+   "description": "Text of a notice appropriate for describing the copyright aspects of this Creative Work, ideally indicating the owner of the copyright for the Work.",
    "level": "Required by Google"
   }
  ],
@@ -15260,7 +15260,7 @@
    "expects": [
     "Duration"
    ],
-   "description": "The length of time it takes to prepare the items to be used in instructions or a direction, in [ISO 8601 duration format](http://en.wikip...",
+   "description": "The length of time it takes to prepare the items to be used in instructions or a direction, in ISO 8601 duration format.",
    "level": "Recommended by Google"
   },
   {
@@ -15269,7 +15269,7 @@
    "expects": [
     "Duration"
    ],
-   "description": "The time it takes to actually cook the dish, in [ISO 8601 duration format](http://en.wikipedia.org/wiki/ISO_8601).",
+   "description": "The time it takes to actually cook the dish, in ISO 8601 duration format.",
    "level": "Recommended by Google"
   },
   {
@@ -15278,7 +15278,7 @@
    "expects": [
     "Duration"
    ],
-   "description": "The total time required to perform instructions or a direction (including time to prepare the supplies), in [ISO 8601 duration format](ht...",
+   "description": "The total time required to perform instructions or a direction (including time to prepare the supplies), in ISO 8601 duration format.",
    "level": "Recommended by Google"
   },
   {
@@ -15346,7 +15346,7 @@
     "PropertyValue",
     "Text"
    ],
-   "description": "An ingredient or ordered list of ingredients and potentially quantities used in the recipe, e.g.",
+   "description": "An ingredient or ordered list of ingredients and potentially quantities used in the recipe, e.g. 1 cup of sugar, flour or garlic.",
    "level": "Recommended by Google"
   },
   {
@@ -15357,7 +15357,7 @@
     "ItemList",
     "Text"
    ],
-   "description": "A step in making the recipe, in the form of a single item (document, video, etc.) or an ordered list with HowToStep and/or HowToSection i...",
+   "description": "A step in making the recipe, in the form of a single item (document, video, etc.) or an ordered list with HowToStep and/or HowToSection items.",
    "level": "Recommended by Google"
   },
   {
@@ -15523,7 +15523,7 @@
    "expects": [
     "Person"
    ],
-   "description": "A director of e.g.",
+   "description": "A director of e.g. TV, radio, movie, video gaming etc. content, or of an event.",
    "level": "Recommended by Google"
   },
   {
@@ -15619,7 +15619,7 @@
     "Text",
     "URL"
    ],
-   "description": "Media type typically expressed using a MIME format (see [IANA site](http://www.iana.org/assignments/media-types/media-types.xhtml) and [M...",
+   "description": "Media type typically expressed using a MIME format (see IANA site and MDN reference), e.g. application/zip for a SoftwareApplication binary, audio/mpeg for .mp3 etc. In cases where a CreativeWork has several media type representations,…",
    "level": "Optional"
   },
   {
@@ -15668,7 +15668,7 @@
     "Duration",
     "QuantitativeValue"
    ],
-   "description": "The duration of the item (movie, audio recording, event, etc.) in [ISO 8601 duration format](http://en.wikipedia.org/wiki/ISO_8601).",
+   "description": "The duration of the item (movie, audio recording, event, etc.) in ISO 8601 duration format.",
    "level": "Optional"
   }
  ],
@@ -15737,7 +15737,7 @@
     "DataFeed",
     "URL"
    ],
-   "description": "The URL for a feed, e.g.",
+   "description": "The URL for a feed, e.g. associated with a podcast series, blog, or series of date-stamped updates.",
    "level": "Optional"
   },
   {
@@ -15842,7 +15842,7 @@
    "expects": [
     "Person"
    ],
-   "description": "A director of e.g.",
+   "description": "A director of e.g. TV, radio, movie, video gaming etc. content, or of an event.",
    "level": "Optional"
   },
   {

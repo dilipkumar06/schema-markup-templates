@@ -4,7 +4,7 @@ Free, open-source tools for writing and checking structured data. No account, no
 
 Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/).
 
-Live site (after deployment): https://dilipkumar06.github.io/schema-markup-templates/
+Live site: https://dilipkumar06.github.io/schema-markup-templates/
 
 ![Generator](docs/screenshots/generator.png)
 
@@ -78,7 +78,7 @@ Run `npm test` and `npm run check` before a pull request. See [CONTRIBUTING.md](
 
 ## Deployment
 
-In the repository settings open Pages and set Source to **GitHub Actions**. Every push to `main` then deploys. For a custom domain, set it there and build with `SITE_URL=https://your.domain/`.
+Every push to `main` deploys the site with GitHub Actions. In a fork, first open Settings, Pages and set Source to **GitHub Actions**. For a custom domain, set it there and build with `SITE_URL=https://your.domain/`.
 
 ## Roadmap
 
