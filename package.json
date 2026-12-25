@@ -1,0 +1,15 @@
+{
+  "name": "schema-markup-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "bin": { "schema-validate": "bin/schema-validate.mjs" },
+  "exports": {
+    "./validate": "./assets/js/lib/validate.js",
+    "./vocab": "./assets/js/lib/vocab.js",
+    "./extract": "./assets/js/lib/extract.js",
+    "./vocabulary.json": "./data/vocabulary.json"
+  },
+  "scripts": { "build": "node scripts/build.mjs", "test": "node --test", "check": "node scripts/check.mjs", "serve": "node scripts/serve.mjs" }
+}
