@@ -109,4 +109,4 @@ Need help implementing structured data correctly? I take on schema markup work. 
 ## Related open-source projects
 
 - [Core Web Vitals Toolkit](https://github.com/dilipkumar06/core-web-vitals-checklist) ([live app](https://dilipkumar06.github.io/core-web-vitals-checklist/))
-- [WordPress SEO Toolkit](https://github.com/dilipkumar06/wordpress-seo-checklist)
+- [WordPress SEO Toolkit](https://github.com/dilipkumar06/wordpress-seo-checklist) ([live app](https://dilipkumar06.github.io/wordpress-seo-checklist/))
