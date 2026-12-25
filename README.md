@@ -2,6 +2,8 @@
 
 Free, open-source tools for writing and checking structured data. No account, no server: it runs in your browser.
 
+Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/).
+
 Live site (after deployment): https://dilipkumar06.github.io/schema-markup-templates/
 
 ![Generator](docs/screenshots/generator.png)
@@ -89,6 +91,12 @@ In the repository settings open Pages and set Source to **GitHub Actions**. Ever
 - [Schema.org](https://schema.org/)
 - [Google Search Central: structured data](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)
 - [JSON-LD 1.1](https://www.w3.org/TR/json-ld11/)
+
+## Need help?
+
+**Free:** stuck using this project? [Open an issue](https://github.com/dilipkumar06/schema-markup-templates/issues) and describe what happened. I'll help you there.
+
+**Done for you:** Need structured data set up or errors fixed? I can add and validate schema on your site. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/) with your website address, and I'll suggest a package and quote.
 
 ## Licence
 
