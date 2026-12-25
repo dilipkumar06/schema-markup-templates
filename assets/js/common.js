@@ -8,7 +8,13 @@ import { LAYERS } from './lib/validate.js';
 export const $ = (s, root = document) => root.querySelector(s);
 export const $$ = (s, root = document) => [...root.querySelectorAll(s)];
 const DATA = new URL('../../data/', import.meta.url);
-export const loadJson = async (name) => (await fetch(new URL(name, DATA))).json();
+// Buttons have nothing to act on until the page data is here, so they stay off while it loads.
+let pending = 0, held = [];
+export async function whileLoading(load) {
+  if (!pending++) { held = $$('main :is(button, select, input[type="file"]):not(:disabled)'); for (const n of held) n.disabled = true; }
+  try { return await load; } finally { if (!--pending) for (const n of held) n.disabled = false; }
+}
+export const loadJson = (name) => whileLoading(fetch(new URL(name, DATA)).then((r) => r.json()));
 export const loadVocab = async () => createVocab(await loadJson('vocabulary.json'));
 
 // Text is always set as text nodes, never parsed as HTML.

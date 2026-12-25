@@ -181,3 +181,9 @@ test('command line tool reports failures through its exit code', async () => {
   assert.equal(run('package.json').status, 1);
   assert.match(run('--json', 'product.json').stdout, /"eligibility"/);
 });
+
+test('the enquiry form cannot be submitted before its script runs', () => {
+  const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+  assert.match(read('pages/enquiry.html'), /<button type="submit" disabled>/);
+  assert.match(read('assets/js/pages/enquiry.js'), /disabled = false/);
+});

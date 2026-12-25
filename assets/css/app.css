@@ -110,3 +110,4 @@ footer nav ul { margin:6px 0; }
 @media print { .cta, .assist, #more-tools { display:none !important; } }
 @media (max-width: 420px) { header { gap:6px; padding:10px; } .logo { font-size:.88rem; gap:6px; } header > button { padding:7px 8px; } }
 @media (min-width: 761px) and (max-width: 1180px) { header > nav { order:3; flex-basis:100%; } header nav ul { gap:4px 12px; } }
+main li { padding-block:1px; }

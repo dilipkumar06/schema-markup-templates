@@ -27,7 +27,7 @@ $('#report').addEventListener('click', async (e) => {
   download(`structured-data-report.${format}`, make(r), type);
   announce(`${format.toUpperCase()} report created.`);
 });
-$('#brand').value = state().brand;
+$('#brand').value ||= state().brand;
 $('#credit').checked = state().credit !== false;
-$('#source').value = handoff.take();
+$('#source').value ||= handoff.take(); // Keeps anything typed while the page was loading.
 preview();

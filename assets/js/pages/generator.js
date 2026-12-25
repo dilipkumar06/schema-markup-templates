@@ -98,9 +98,12 @@ function form(node, example) {
     const id = `list${serial++}`;
     const name = el('input', { 'aria-label': `Add a property to ${label(types)}`, placeholder: `Add property to ${label(types)}` });
     name.setAttribute('list', id);
+    // Filled on first use: every nested object has its own list of up to 100 properties.
+    const list = el('datalist', { id });
+    name.addEventListener('focus', () => list.append(...available.map((p) => option(p))), { once: true });
     const add = () => { const p = name.value.trim(); if (!available.includes(p)) return announce(`"${p}" is not a property of ${label(types)}.`, true); node[p] = blankFor(p); draw(); };
     name.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); add(); } });
-    rows.push(el('div', { className: 'prop' }, name, el('datalist', { id }, available.map((p) => option(p))), el('button', { type: 'button', onclick: add }, 'Add property')));
+    rows.push(el('div', { className: 'prop' }, name, list, el('button', { type: 'button', onclick: add }, 'Add property')));
   }
   return el('div', {}, rows);
 }
