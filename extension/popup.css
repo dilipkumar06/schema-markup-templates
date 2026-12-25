@@ -1,0 +1,7 @@
+body { width:420px; margin:0; padding:12px; font:13px/1.5 system-ui,sans-serif; }
+h1 { font-size:15px; margin:0 0 6px; }
+button { font:inherit; padding:4px 10px; }
+section { border-top:1px solid #ccc; padding:6px 0; }
+pre { max-height:220px; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; background:#f4f5f7; padding:8px; }
+.error { color:#a1160a; } .warning { color:#7a4a00; }
+@media (prefers-color-scheme: dark) { body { background:#16181d; color:#eee; } pre { background:#22252c; } a { color:#8fb8ff; } .error { color:#ff9b90; } .warning { color:#ffc56b; } }
